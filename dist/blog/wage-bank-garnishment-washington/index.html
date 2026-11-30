@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Wage and Bank Garnishment, Spokane WA | Justin D. Leigh</title>
+    <meta name="description" content="Garnishing wages and bank accounts in Washington under chapter 6.27 RCW: the writ, service, the answer, the exemptions and the hearing. From a Spokane lawyer.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-Bn5u_CrQ.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-DwNH9erH.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/wage-bank-garnishment-washington">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/wage-bank-garnishment-washington">
+  <meta property="og:title" content="Wage and Bank Garnishment, Spokane WA | Justin D. Leigh">
+  <meta property="og:description" content="Garnishing wages and bank accounts in Washington under chapter 6.27 RCW: the writ, service, the answer, the exemptions and the hearing. From a Spokane lawyer.">
+  <meta name="twitter:title" content="Wage and Bank Garnishment, Spokane WA | Justin D. Leigh">
+  <meta name="twitter:description" content="Garnishing wages and bank accounts in Washington under chapter 6.27 RCW: the writ, service, the answer, the exemptions and the hearing. From a Spokane lawyer.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Wage and Bank Garnishment in Washington: What the Writ Reaches and What the Debtor Keeps","description":"Garnishing wages and bank accounts in Washington under chapter 6.27 RCW: the writ, service, the answer, the exemptions and the hearing. From a Spokane lawyer.","url":"https://www.justindleigh.com/blog/wage-bank-garnishment-washington","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/wage-bank-garnishment-washington"},"datePublished":"2026-10-04","dateModified":"2026-11-30","wordCount":2393,"inLanguage":"en-US","articleSection":"Judgment Collection and Enforcement","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-8 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm group-hover:bg-gold/10 transition-colors">JL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/book" data-discover="true">Book a Call</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Wage and Bank Garnishment in Washington: What the Writ Reaches and What the Debtor Keeps</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>11 min read</span><span class="text-white/20">·</span><time datetime="2026-11-29">November 29, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">You have a judgment and you know where the debtor works. You may also know where he banks, because the last check he wrote you bounced. Months have gone by and nothing has been paid. A writ of garnishment can take money from the employer or the bank before it reaches him. Whether it does depends on the order in which the writ, the notices and the service are done, and on what the exemptions leave behind.</p><p class="text-white/75 text-base leading-relaxed mb-5">Garnishment makes the debtor's employer or bank a party. The clerk dockets it as garnishee defendant, the writ orders it to hold what it owes the debtor, and its answer is signed under penalty of perjury. RCW 6.27.070(1); RCW 6.27.190(1). The garnishee had no part in the debt, RCW 6.27.005, and the statute is exacting about how it is brought in.</p><p class="text-white/75 text-base leading-relaxed mb-5">This article is written from the creditor's side, but a debtor who has found a writ on a paycheck or an account will find the exemptions and deadlines here too. The life of the judgment itself, its ten-year clock and its lien on real estate, is covered in Collecting a Judgment in Washington.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Who can issue a writ of garnishment, and when?</h2><p class="text-white/75 text-base leading-relaxed mb-5">After judgment, the clerk of a superior or district court may issue a writ for a judgment creditor whose judgment in that court is wholly or partially unsatisfied. RCW 6.27.020(1). In district court the creditor's attorney of record may issue the writ. RCW 6.27.020(2). The window is the ten years that governs all process on the judgment, plus any extension the court grants. RCW 6.17.020(1), (3).</p><p class="text-white/75 text-base leading-relaxed mb-5">The writ issues on a judgment of the court it comes from. A judgment from another state is filed here first, and the clerk then treats it like a Washington superior court judgment. RCW 6.36.025(1). A money judgment from another country must first be recognized, and is then enforceable in the same manner as a judgment rendered in this state. RCW 6.40A.060(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">The application is an affidavit stating the unpaid amount, the garnishee's name and address, the creditor's belief that the garnishee owes the debtor nonexempt money or holds nonexempt property, and whether the garnishee is the debtor's employer. RCW 6.27.060.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">Before judgment</h3><p class="text-white/75 text-base leading-relaxed mb-5">Chapter 6.26 RCW allows garnishment before judgment and makes it hard on purpose. Wages are reachable only if the defendant is not a resident or is leaving the state, hiding from service, or moving property out of the state to delay or defraud creditors. RCW 6.26.010(2). The plaintiff posts a bond, ordinarily double the claim, and usually must give notice and an opportunity for a hearing first. RCW 6.26.020; RCW 6.26.060(1). A plaintiff who then loses the case faces a damages action, and the court may award the defendant attorney fees. RCW 6.26.040.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What does the writ have to say?</h2><p class="text-white/75 text-base leading-relaxed mb-5">After judgment, the writ states the amount the garnishee must hold: the unsatisfied judgment, interest to date, a per-day interest estimate, costs and fees, and the estimated costs of the garnishment. RCW 6.27.090(1).</p><p class="text-white/75 text-base leading-relaxed mb-5">A writ on a judgment for consumer debt must state conspicuously in its caption that it is based on consumer debt, and private student loan debt and child support carry their own caption statements. RCW 6.27.100(1); RCW 6.27.105(1). Consumer debt is any obligation of a consumer arising from a transaction primarily for personal, family or household purposes, and it includes medical debt. RCW 6.01.060(2). The caption matters because the garnishee applies the exemption the writ describes. RCW 6.27.150(6).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How are the employer, the bank and the debtor served?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Service on the garnishee is invalid unless the writ goes with the statutory answer form and, except on a continuing lien on earnings, a twenty dollar check or money order for the answer fee. RCW 6.27.110(1). Service is by certified mail, return receipt requested, or by anyone qualified to serve a summons. RCW 6.27.110(2). From then on the garnishee may not pay the debtor what it owed at service or release his property, except as the chapter or the court allows. The hold does not reach the exempt portion. RCW 6.27.120(1), (2).</p><p class="text-white/75 text-base leading-relaxed mb-5">A writ to a bank, savings and loan or credit union names a branch or the institution. RCW 6.27.080(1). The creditor must supply the debtor's account number, tax identification number, or residence and occupation, in the writ or in a signed statement served with the writ. Without that information, service is incomplete. The bank is then not liable for funds it fails to discover. RCW 6.27.080(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">On or before the day the garnishee is served, the creditor mails the debtor, by certified mail, copies of the writ and the application affidavit. Personal service on the debtor within two days after that day is the alternative. An individual debtor also gets the statutory notice of rights and an exemption claim form. RCW 6.27.130(1). The mailing is not jurisdictional. But no judgment against the garnishee can be entered until proof of the mailing or service is on file, and a debtor substantially injured by a failure may ask the court to set the garnishment aside and award damages. RCW 6.27.130(2).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How does a wage garnishment work, and how long does it last?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Against an employer the creditor ordinarily uses a writ for a continuing lien on earnings, which reaches more than one paycheck. RCW 6.27.105; RCW 6.27.330(1). Once the employer answers that the debtor works there, the judgment becomes a lien on nonexempt earnings due on the writ's effective date and on later nonexempt earnings. RCW 6.27.350(1).</p><p class="text-white/75 text-base leading-relaxed mb-5">The lien ends when the withholding reaches the amount in the writ, or with the employer's payroll period ending on or before sixty days after the effective date, whichever comes first. It ends sooner if the job ends, the judgment is satisfied or vacated, or the writ is dismissed. A new writ served while an earlier one is running takes effect when the earlier one terminates. RCW 6.27.350(1). A large judgment therefore takes a series of writs.</p><p class="text-white/75 text-base leading-relaxed mb-5">Near the end of the lien the creditor mails the employer a second answer form, due within twenty days. RCW 6.27.350(2), (3). The lien outranks later garnishments but not withholding for child support. RCW 6.27.360. An employer may not fire an employee over a garnishment unless garnishments on three or more separate debts arrive within twelve months. RCW 6.27.170.</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=wage-bank-garnishment-washington&amp;area=Judgment%20Collection%20and%20Enforcement" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How much of a paycheck is exempt in Washington?</h2><p class="text-white/75 text-base leading-relaxed mb-5">It depends on what the judgment is for. In most cases RCW 6.27.150 protects, for each week, a floor tied to the minimum wage or a percentage of disposable earnings, whichever is greater. Disposable earnings are what is left after deductions the law requires. RCW 6.27.010(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">For a debt that is not consumer debt, private student loan debt or spousal maintenance, the debtor keeps the greater of thirty-five times the federal minimum hourly wage or seventy-five percent of disposable earnings. RCW 6.27.150(1).</p><p class="text-white/75 text-base leading-relaxed mb-5">For consumer debt the debtor keeps the greater of thirty-five times the state minimum hourly wage or eighty percent of disposable earnings. RCW 6.27.150(4).</p><p class="text-white/75 text-base leading-relaxed mb-5">For private student loan debt the debtor keeps the greater of fifty times the highest minimum wage in the state or eighty-five percent of disposable earnings. RCW 6.27.150(3). On a court order for spousal maintenance, other than a mandatory wage assignment, half of disposable earnings is exempt. RCW 6.27.150(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">The statute gives multipliers rather than dollar amounts because the minimum wage it points to changes over time. The employer does the arithmetic, whatever the pay period, and pays the exempt amount to the employee. RCW 6.27.150(5), (6).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How much is protected in a garnished bank account?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The protected amount turns on the kind of debt. As RCW 6.15.010(1)(d)(iii)(A) reads in November 2026, bank accounts and securities are exempt up to $2,000 on a consumer debt judgment, all of it automatically protected. Private student loan debt carries a $2,500 limit, with $1,000 automatically protected. Any other debt leaves $500, automatically protected.</p><p class="text-white/75 text-base leading-relaxed mb-5">The bank applies the automatic protection without any claim from the debtor. Above the automatically protected amount, as on private student loan debt, the exemption has to be claimed. If the accounts total no more than the protected amount, the bank releases everything and holds nothing. If they total more, it releases at least that amount and holds no more than the writ states. RCW 6.27.100(1). Married persons and domestic partners with documented community funds are measured against double the amount. RCW 6.27.100(1), (3)(b).</p><p class="text-white/75 text-base leading-relaxed mb-5">The figures will move. Beginning July 1, 2027, the Department of Revenue adjusts them every three years to track the consumer price index, rounded to the nearest $25. RCW 6.15.010(1)(d)(iii)(B). A writ uses the figure as adjusted and published. RCW 6.27.100(3)(a).</p><p class="text-white/75 text-base leading-relaxed mb-5">Some accounts are exempt whatever the balance. The statutory notice tells the debtor that an account holding only benefits such as Social Security, SSI, veterans' benefits, unemployment compensation or a qualified pension may be claimed as fully exempt, and a mixed account partly exempt. RCW 6.27.140(1).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How does the debtor claim an exemption, and how fast does it move?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The debtor files a claim with the clerk and mails a copy to the creditor within twenty-eight days after the date on the writ. If the writ was served on the garnishee more than seven days after its date, a claim within twenty-one days after that service is also timely. RCW 6.27.160(1). A creditor who objects must, within seven days of receiving the claim, mail the debtor a declaration of the grounds with notice of a hearing set no later than fourteen days after receipt. At that hearing the debtor carries the burden of proof, including documents showing the source and amount of the funds. The prevailing party recovers costs, and a fee if the claim or the objection was not made in good faith. RCW 6.27.160(2). A creditor who does not object must have the funds released within ten days of receiving the claim or owe the debtor fifty dollars plus actual damages. RCW 6.27.160(3). Collecting a Judgment in Washington covers the hearing in more detail.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What happens after the garnishee answers, or fails to?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The garnishee has twenty days from service to answer. RCW 6.27.070(1). If the answer shows money owed to the debtor and proof of service on the debtor is on file, the court enters judgment against the garnishee for the nonexempt amount. Absent an unresolved exemption claim or a controversion, the creditor can take that judgment ex parte. RCW 6.27.250(1)(a).</p><p class="text-white/75 text-base leading-relaxed mb-5">Either the creditor or the debtor may controvert an answer that party believes is wrong, by affidavit within twenty days after the answer is filed. RCW 6.27.210. The prevailing party recovers costs and a reasonable attorney fee, though none are taxed against the debtor when the creditor controverts. RCW 6.27.230. An answer showing nothing that no one controverts within twenty days discharges the garnishee. RCW 6.27.240.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">No answer at all</h3><p class="text-white/75 text-base leading-relaxed mb-5">A garnishee that never answers risks a default judgment for the creditor's full unpaid judgment, whether or not it owed the debtor anything, after at least ten days' notice. RCW 6.27.100(1); RCW 6.27.200. The amount is not final. Within seven days after being served with the first writ to enforce that default, the garnishee may move to reduce the judgment. The reduced amount is the nonexempt funds it actually held plus any nonexempt earnings under the lien, or one hundred dollars, whichever is more. The creditor then recovers a reasonable fee for responding. RCW 6.27.200.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">The writ goes out without the answer form or, on a writ other than a wage lien, the twenty dollar check. Service is invalid without them, and everything after service rests on that defect.</p><p class="text-white/75 text-base leading-relaxed mb-5">The bank writ leaves out the account number, tax identification number, or residence and occupation. Service is incomplete, and the bank owes nothing for funds it fails to find.</p><p class="text-white/75 text-base leading-relaxed mb-5">A consumer debt judgment goes out on a writ that does not say consumer debt. The wage exemption and the bank figures both differ for consumer debt, and the garnishee follows the writ. The debtor is left to claim the difference. RCW 6.27.160(1).</p><p class="text-white/75 text-base leading-relaxed mb-5">The creditor assumes one wage writ will pay the judgment. The lien ends with the payroll period closing on or before day sixty, and nobody serves the next writ.</p><p class="text-white/75 text-base leading-relaxed mb-5">The judgment is paid from another source and the garnishment stays up. On written demand the creditor has twenty days to dismiss the garnishment. If the garnishee is still holding funds after that, the creditor owes the debtor one hundred dollars plus costs and damages. RCW 6.27.320.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">Most of it is getting the paper right the first time. That means the right form for the kind of debt, a correct hold amount, the right branch, and a complete service packet. The debtor's copies go out the same day. After that the work is a calendar. Twenty days for the answer, twenty-eight for an exemption claim, seven to object, ten to release, twenty to controvert, and a second answer near the end of each wage lien.</p><p class="text-white/75 text-base leading-relaxed mb-5">I am an independent attorney in downtown Spokane, at 601 W. 1st Ave., Suite 1400. My practice is civil litigation, real estate, land use, and business and regulatory work, and judgment collection and enforcement is handled alongside it, in Washington superior and district courts, most often in Spokane, Klickitat, Kittitas, Benton, Franklin and Yakima counties. I am admitted in Washington, WSBA #55307, and in Oregon, OSB #242384, which is directly relevant here, because judgments cross that state line in both directions. I represent clients throughout Washington.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">If you are holding a judgment and know where the debtor works or banks</h2><p class="text-white/75 text-base leading-relaxed mb-5">If you hold a Washington judgment and know the debtor's employer or bank, my office offers a free initial consultation by appointment in downtown Spokane. Bring the judgment itself, or the county and the cause number, and what you know about where the debtor is paid and where he banks, because a writ reaches only the garnishee it names correctly.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/collecting-a-judgment-washington" data-discover="true">Collecting a Judgment in Washington: The Ten-Year Clock and the Ninety-Day Window</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/foreign-country-judgment-washington" data-discover="true">Enforcing a Canadian or Other Foreign-Country Judgment in Washington: Recognition Comes First</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/creditor-rights-debtor-bankruptcy" data-discover="true">My Debtor Filed Bankruptcy: What Happens to My Judgment or Claim in Washington?</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=wage-bank-garnishment-washington&amp;area=Judgment%20Collection%20and%20Enforcement" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-7 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs">JL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>

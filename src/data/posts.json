@@ -4912,7 +4912,12 @@
     ],
     "words": 4435,
     "minutes": 20,
-    "file": "30-collecting-a-judgment-washington.docx"
+    "file": "30-collecting-a-judgment-washington.docx",
+    "related": [
+      "foreign-country-judgment-washington",
+      "wage-bank-garnishment-washington",
+      "creditor-rights-debtor-bankruptcy"
+    ]
   },
   {
     "slug": "lcb-tied-house-undue-influence-washington",
@@ -8060,5 +8065,560 @@
     ],
     "words": 2040,
     "minutes": 9
+  },
+  {
+    "slug": "foreign-country-judgment-washington",
+    "title": "Enforcing a Canadian or Other Foreign-Country Judgment in Washington: Recognition Comes First",
+    "titleTag": "Foreign-Country Judgments, Spokane WA | Justin D. Leigh",
+    "practiceArea": "Judgment Collection and Enforcement",
+    "published": "2026-11-29",
+    "description": "How a money judgment from Canada or another country gets recognized and enforced in Washington under chapter 6.40A RCW. A Spokane lawyer explains.",
+    "lede": "You sued a contractor in British Columbia and won. The judgment says he owes you $85,000, and he has since moved his trucks and his family to Spokane Valley. You have a certified copy, and you expect to hand it to the Spokane County clerk the way you would a judgment from Idaho. That filing will not work. A judgment from another country cannot be enforced in Washington until a Washington court, usually in a lawsuit of its own, decides to recognize the judgment.",
+    "intro": [
+      "Washington handles judgments from outside the state on two separate tracks. A judgment from another state or from a federal court travels under chapter 6.36 RCW, and the creditor may file it with a clerk. A judgment from another country travels under chapter 6.40A RCW, the Uniform Foreign-Country Money Judgments Recognition Act, and the creditor has to ask a court to recognize the judgment. RCW 6.40A.901.",
+      "This page covers the second track. Once a judgment is recognized, collecting it is the same work as collecting any Washington judgment, and the firm's article on collecting a judgment in Washington walks through that work."
+    ],
+    "sections": [
+      {
+        "heading": "What counts as a foreign-country judgment?",
+        "paras": [
+          {
+            "p": "A foreign-country judgment is a judgment of a court of a foreign country. RCW 6.40A.010(2). The definition of foreign country works by exclusion. It means any government other than the United States, a state, district, commonwealth, territory or insular possession of the United States, or any other government whose judgments Washington first evaluates under the full faith and credit clause. RCW 6.40A.010(1). A judgment from a court in British Columbia, Alberta, Mexico or England falls on this side of the line."
+          },
+          {
+            "p": "The act does not reach everything those courts issue. It applies to a foreign-country judgment to the extent the judgment grants or denies recovery of a sum of money and, under the law of the country where it was rendered, is final, conclusive and enforceable. RCW 6.40A.020(1). An order to do or stop doing something is outside the act, and a money judgment that is not yet final, conclusive and enforceable where it was rendered is outside the act as well. The words \"or denies\" matter too. A defendant who won abroad holds a foreign-country judgment and can raise that judgment if the same claim is filed again here."
+          }
+        ]
+      },
+      {
+        "heading": "Why can't I just file a Canadian judgment with the county clerk?",
+        "paras": [
+          {
+            "p": "Because the filing statute does not cover one. Chapter 6.36 RCW lets a creditor file an authenticated copy of a foreign judgment with the clerk of any superior court, and the clerk treats the filing as a Washington superior court judgment. RCW 6.36.025(1). In that chapter, though, \"foreign judgment\" means a judgment, decree or order of a court of the United States or of any state or territory that is entitled to full faith and credit in this state. RCW 6.36.010(1). A judgment from Canada or Mexico is not entitled to full faith and credit."
+          },
+          {
+            "p": "Chapter 6.40A RCW requires a lawsuit instead. If recognition is sought as an original matter, the issue is raised by filing an action seeking recognition of the foreign-country judgment. RCW 6.40A.050(1). That is a civil case in its own right, with a defendant who gets to respond, and under the act the foreign judgment becomes enforceable here when the court finds the judgment entitled to recognition. RCW 6.40A.060."
+          },
+          {
+            "p": "A pending case offers a shorter path. If recognition is sought in an action already pending, the issue may be raised by counterclaim, cross-claim or affirmative defense. RCW 6.40A.050(2)."
+          }
+        ]
+      },
+      {
+        "heading": "Does the court have to recognize the judgment, and who proves what?",
+        "paras": [
+          {
+            "p": "As a rule, yes. Except as the act itself provides, a court of this state shall recognize a foreign-country judgment to which the chapter applies. RCW 6.40A.030(1). None of the grounds for refusing recognition is that the foreign court got the facts or the law wrong."
+          },
+          {
+            "p": "The burden is split. The party seeking recognition has the burden of establishing that the chapter applies, meaning a money judgment that is final, conclusive and enforceable where it was rendered and not one of the excluded kinds. RCW 6.40A.020(3). The party resisting recognition has the burden of establishing that a ground for nonrecognition exists. RCW 6.40A.030(4)."
+          }
+        ]
+      },
+      {
+        "heading": "What can the debtor raise against recognition?",
+        "paras": [
+          {
+            "p": "The act sorts the defenses into two lists. On the first, the court has no choice. On the second, the court may refuse but is not required to."
+          },
+          {
+            "sub": "Grounds that require the court to refuse"
+          },
+          {
+            "p": "A court of this state may not recognize a foreign-country judgment rendered under a judicial system that does not provide impartial tribunals or procedures compatible with due process of law. Nor may the court recognize a judgment from a foreign court that lacked personal jurisdiction over the defendant or jurisdiction over the subject matter. RCW 6.40A.030(2)."
+          },
+          {
+            "p": "On personal jurisdiction, the act limits the argument. A judgment may not be refused recognition for lack of personal jurisdiction if the defendant was personally served in the foreign country, appeared voluntarily other than to protect seized property or contest jurisdiction, or agreed before the case began to submit to that court's jurisdiction over the subject matter involved. The same holds if the defendant was domiciled there when the case began, or was a business organized there or with its principal place of business there. A business office there suffices when the claim arose out of business done through that office, as does driving or flying there when the claim arose out of that operation. RCW 6.40A.040(1). The list is not exclusive. RCW 6.40A.040(2)."
+          },
+          {
+            "sub": "Grounds that allow the court to refuse"
+          },
+          {
+            "p": "A court of this state need not recognize a foreign-country judgment on any of eight further grounds. RCW 6.40A.030(3). Two concern the defendant's chance to be heard: no notice of the foreign proceeding in time to defend, or fraud that deprived the losing party of an adequate opportunity to present its case. Two concern the judgment itself: a judgment or underlying claim repugnant to the public policy of Washington or of the United States, or a conflict with another final and conclusive judgment."
+          },
+          {
+            "p": "The other four concern where and how the case was heard. The foreign case may have been contrary to the parties' agreement to resolve the dispute elsewhere. Where jurisdiction rested only on personal service, the foreign court may have been a seriously inconvenient forum. The circumstances may raise substantial doubt about the integrity of the rendering court with respect to the judgment. Or the specific proceeding may not have been compatible with due process."
+          },
+          {
+            "p": "Due process appears on both lists for a reason. The mandatory ground looks at the foreign judicial system as a whole. The discretionary ground looks at the one proceeding that produced this judgment."
+          }
+        ]
+      },
+      {
+        "heading": "How long do I have to bring a recognition action?",
+        "paras": [
+          {
+            "p": "Possibly less time than the statute's number suggests. An action to recognize a foreign-country judgment must be commenced within the earlier of two periods: the time during which the judgment is effective in the foreign country, or fifteen years from the date the judgment became effective there. RCW 6.40A.080."
+          },
+          {
+            "p": "Fifteen years is a ceiling, not a promise. If the country or province that issued the judgment lets the judgment lapse sooner, the Washington deadline lapses on the same day. The chapter applies to all actions commenced on or after July 26, 2009, in which recognition of a foreign-country judgment is raised. RCW 6.40A.902."
+          }
+        ]
+      },
+      {
+        "heading": "What if the debtor appeals in the foreign country?",
+        "paras": [
+          {
+            "p": "The Washington court may pause. If a party establishes that an appeal from a foreign-country judgment is pending or will be taken, the court may stay any proceedings on the judgment until the appeal is concluded, the time for appeal expires, or the appellant has had sufficient time to prosecute the appeal and has not prosecuted the appeal. RCW 6.40A.070."
+          },
+          {
+            "p": "The word is \"may.\" A stay is for the court to decide, not a right the debtor holds, and the last condition keeps an idle appeal abroad from holding the Washington case open indefinitely."
+          }
+        ]
+      },
+      {
+        "heading": "What happens after the court recognizes the judgment?",
+        "paras": [
+          {
+            "p": "The judgment then works like a Washington judgment. To the extent a recognized foreign-country judgment grants or denies recovery of a sum of money, the judgment is conclusive between the parties to the same extent as a sister-state judgment entitled to full faith and credit. The judgment is also enforceable in the same manner and to the same extent as a judgment rendered in this state. RCW 6.40A.060."
+          },
+          {
+            "p": "From there the work is the work of any Washington judgment: the lien on real property, execution, supplemental proceedings to find assets, and the debtor's exemptions. The firm's article on collecting a judgment in Washington covers each of those. Garnishing wages and bank accounts has its own article. If the debtor files bankruptcy, the article on a creditor's rights in a debtor's bankruptcy explains what changes."
+          }
+        ]
+      },
+      {
+        "heading": "What about foreign tax judgments, fines, support and divorce?",
+        "paras": [
+          {
+            "p": "They are outside the act, even when they order payment of money. The chapter does not apply to a foreign-country judgment to the extent the judgment is a judgment for taxes, a fine or other penalty, or a judgment for divorce, support or maintenance or other judgment rendered in connection with domestic relations. RCW 6.40A.020(2)."
+          },
+          {
+            "p": "Outside the act is not the same as unenforceable. The chapter does not prevent recognition, under principles of comity or otherwise, of a foreign-country judgment outside its scope. RCW 6.40A.090. What the excluded judgment loses is the statute's structure: mandatory recognition, defined defenses and defined burdens."
+          },
+          {
+            "p": "Support orders from another country have their own statute, the Uniform Interstate Family Support Act, chapter 26.21A RCW. That chapter defines a foreign support order as a support order of a foreign tribunal and defines registering as recording or filing an order from another state or a foreign country in a Washington tribunal. RCW 26.21A.010(6), (21). Its definition of foreign country is narrower. The country must authorize support orders and must also be a declared foreign reciprocating country, have a reciprocal arrangement with Washington, have substantially similar procedures, or be a country where the 2007 Hague child support convention is in force with respect to the United States. RCW 26.21A.010(5)."
+          }
+        ]
+      },
+      {
+        "heading": "Where this goes wrong",
+        "paras": [
+          {
+            "p": "The foreign judgment goes to the clerk like a sister-state judgment. Someone who has filed Oregon and Idaho judgments under chapter 6.36 RCW follows the same steps with a Canadian one, but that chapter covers only judgments entitled to full faith and credit. The months lost waiting on a filing that could not work come out of the limitation period."
+          },
+          {
+            "p": "The fifteen years is treated as the deadline. The action must be commenced within the earlier of fifteen years or the time the judgment stays effective where it was issued. A creditor who counts only to fifteen can find the shorter period already gone."
+          },
+          {
+            "p": "A default judgment is brought here with no thought about notice. A judgment entered abroad after thin service is exposed under the notice ground and sometimes under personal jurisdiction. The proof of service and of the debtor's ties to the foreign country belongs in hand before the complaint is filed."
+          },
+          {
+            "p": "Recognition is treated as the finish line. A recognized judgment is enforceable, and nothing more happens until somebody finds the assets and enforces the judgment against them."
+          }
+        ]
+      },
+      {
+        "heading": "What a lawyer does here",
+        "paras": [
+          {
+            "p": "The first job is fitting the judgment to the right statute: whether it is a money judgment, whether it is final, conclusive and enforceable where it was entered, and whether it is one of the excluded kinds. That answer decides whether the case runs under chapter 6.40A RCW, chapter 26.21A RCW or principles of comity."
+          },
+          {
+            "p": "The second job is the calendar, which means learning how long the judgment stays effective where it was issued and filing well inside the earlier date. The third is the record. The complaint and its evidence have to carry the creditor's burden on finality and enforceability and anticipate the defenses the debtor must prove. After recognition, the work becomes ordinary Washington collection."
+          },
+          {
+            "p": "I am an independent attorney in downtown Spokane, at 601 W. 1st Ave., Suite 1400. My practice is civil litigation, real estate, land use, and business and regulatory work, and judgment collection and enforcement is handled alongside it, in Washington superior and district courts, most often in Spokane, Klickitat, Kittitas, Benton, Franklin and Yakima counties. I am admitted in Washington, WSBA #55307, and in Oregon, OSB #242384. I represent clients throughout Washington."
+          }
+        ]
+      },
+      {
+        "heading": "If you hold a judgment from another country",
+        "paras": [
+          {
+            "p": "If you hold a judgment from Canada or another country against someone who now lives or owns property in Washington, my office offers a free initial consultation by appointment in downtown Spokane. Bring the judgment itself and the date it was entered, because the time limit on recognition is measured from when the judgment took effect where it was issued."
+          }
+        ]
+      },
+      {
+        "heading": "Disclaimer",
+        "paras": [
+          {
+            "p": "This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer."
+          }
+        ]
+      }
+    ],
+    "words": 2192,
+    "minutes": 10,
+    "related": [
+      "collecting-a-judgment-washington",
+      "wage-bank-garnishment-washington",
+      "creditor-rights-debtor-bankruptcy"
+    ]
+  },
+  {
+    "slug": "wage-bank-garnishment-washington",
+    "title": "Wage and Bank Garnishment in Washington: What the Writ Reaches and What the Debtor Keeps",
+    "titleTag": "Wage and Bank Garnishment, Spokane WA | Justin D. Leigh",
+    "practiceArea": "Judgment Collection and Enforcement",
+    "published": "2026-11-29",
+    "description": "Garnishing wages and bank accounts in Washington under chapter 6.27 RCW: the writ, service, the answer, the exemptions and the hearing. From a Spokane lawyer.",
+    "lede": "You have a judgment and you know where the debtor works. You may also know where he banks, because the last check he wrote you bounced. Months have gone by and nothing has been paid. A writ of garnishment can take money from the employer or the bank before it reaches him. Whether it does depends on the order in which the writ, the notices and the service are done, and on what the exemptions leave behind.",
+    "intro": [
+      "Garnishment makes the debtor's employer or bank a party. The clerk dockets it as garnishee defendant, the writ orders it to hold what it owes the debtor, and its answer is signed under penalty of perjury. RCW 6.27.070(1); RCW 6.27.190(1). The garnishee had no part in the debt, RCW 6.27.005, and the statute is exacting about how it is brought in.",
+      "This article is written from the creditor's side, but a debtor who has found a writ on a paycheck or an account will find the exemptions and deadlines here too. The life of the judgment itself, its ten-year clock and its lien on real estate, is covered in Collecting a Judgment in Washington."
+    ],
+    "sections": [
+      {
+        "heading": "Who can issue a writ of garnishment, and when?",
+        "paras": [
+          {
+            "p": "After judgment, the clerk of a superior or district court may issue a writ for a judgment creditor whose judgment in that court is wholly or partially unsatisfied. RCW 6.27.020(1). In district court the creditor's attorney of record may issue the writ. RCW 6.27.020(2). The window is the ten years that governs all process on the judgment, plus any extension the court grants. RCW 6.17.020(1), (3)."
+          },
+          {
+            "p": "The writ issues on a judgment of the court it comes from. A judgment from another state is filed here first, and the clerk then treats it like a Washington superior court judgment. RCW 6.36.025(1). A money judgment from another country must first be recognized, and is then enforceable in the same manner as a judgment rendered in this state. RCW 6.40A.060(2)."
+          },
+          {
+            "p": "The application is an affidavit stating the unpaid amount, the garnishee's name and address, the creditor's belief that the garnishee owes the debtor nonexempt money or holds nonexempt property, and whether the garnishee is the debtor's employer. RCW 6.27.060."
+          },
+          {
+            "sub": "Before judgment"
+          },
+          {
+            "p": "Chapter 6.26 RCW allows garnishment before judgment and makes it hard on purpose. Wages are reachable only if the defendant is not a resident or is leaving the state, hiding from service, or moving property out of the state to delay or defraud creditors. RCW 6.26.010(2). The plaintiff posts a bond, ordinarily double the claim, and usually must give notice and an opportunity for a hearing first. RCW 6.26.020; RCW 6.26.060(1). A plaintiff who then loses the case faces a damages action, and the court may award the defendant attorney fees. RCW 6.26.040."
+          }
+        ]
+      },
+      {
+        "heading": "What does the writ have to say?",
+        "paras": [
+          {
+            "p": "After judgment, the writ states the amount the garnishee must hold: the unsatisfied judgment, interest to date, a per-day interest estimate, costs and fees, and the estimated costs of the garnishment. RCW 6.27.090(1)."
+          },
+          {
+            "p": "A writ on a judgment for consumer debt must state conspicuously in its caption that it is based on consumer debt, and private student loan debt and child support carry their own caption statements. RCW 6.27.100(1); RCW 6.27.105(1). Consumer debt is any obligation of a consumer arising from a transaction primarily for personal, family or household purposes, and it includes medical debt. RCW 6.01.060(2). The caption matters because the garnishee applies the exemption the writ describes. RCW 6.27.150(6)."
+          }
+        ]
+      },
+      {
+        "heading": "How are the employer, the bank and the debtor served?",
+        "paras": [
+          {
+            "p": "Service on the garnishee is invalid unless the writ goes with the statutory answer form and, except on a continuing lien on earnings, a twenty dollar check or money order for the answer fee. RCW 6.27.110(1). Service is by certified mail, return receipt requested, or by anyone qualified to serve a summons. RCW 6.27.110(2). From then on the garnishee may not pay the debtor what it owed at service or release his property, except as the chapter or the court allows. The hold does not reach the exempt portion. RCW 6.27.120(1), (2)."
+          },
+          {
+            "p": "A writ to a bank, savings and loan or credit union names a branch or the institution. RCW 6.27.080(1). The creditor must supply the debtor's account number, tax identification number, or residence and occupation, in the writ or in a signed statement served with the writ. Without that information, service is incomplete. The bank is then not liable for funds it fails to discover. RCW 6.27.080(2)."
+          },
+          {
+            "p": "On or before the day the garnishee is served, the creditor mails the debtor, by certified mail, copies of the writ and the application affidavit. Personal service on the debtor within two days after that day is the alternative. An individual debtor also gets the statutory notice of rights and an exemption claim form. RCW 6.27.130(1). The mailing is not jurisdictional. But no judgment against the garnishee can be entered until proof of the mailing or service is on file, and a debtor substantially injured by a failure may ask the court to set the garnishment aside and award damages. RCW 6.27.130(2)."
+          }
+        ]
+      },
+      {
+        "heading": "How does a wage garnishment work, and how long does it last?",
+        "paras": [
+          {
+            "p": "Against an employer the creditor ordinarily uses a writ for a continuing lien on earnings, which reaches more than one paycheck. RCW 6.27.105; RCW 6.27.330(1). Once the employer answers that the debtor works there, the judgment becomes a lien on nonexempt earnings due on the writ's effective date and on later nonexempt earnings. RCW 6.27.350(1)."
+          },
+          {
+            "p": "The lien ends when the withholding reaches the amount in the writ, or with the employer's payroll period ending on or before sixty days after the effective date, whichever comes first. It ends sooner if the job ends, the judgment is satisfied or vacated, or the writ is dismissed. A new writ served while an earlier one is running takes effect when the earlier one terminates. RCW 6.27.350(1). A large judgment therefore takes a series of writs."
+          },
+          {
+            "p": "Near the end of the lien the creditor mails the employer a second answer form, due within twenty days. RCW 6.27.350(2), (3). The lien outranks later garnishments but not withholding for child support. RCW 6.27.360. An employer may not fire an employee over a garnishment unless garnishments on three or more separate debts arrive within twelve months. RCW 6.27.170."
+          }
+        ]
+      },
+      {
+        "heading": "How much of a paycheck is exempt in Washington?",
+        "paras": [
+          {
+            "p": "It depends on what the judgment is for. In most cases RCW 6.27.150 protects, for each week, a floor tied to the minimum wage or a percentage of disposable earnings, whichever is greater. Disposable earnings are what is left after deductions the law requires. RCW 6.27.010(2)."
+          },
+          {
+            "p": "For a debt that is not consumer debt, private student loan debt or spousal maintenance, the debtor keeps the greater of thirty-five times the federal minimum hourly wage or seventy-five percent of disposable earnings. RCW 6.27.150(1)."
+          },
+          {
+            "p": "For consumer debt the debtor keeps the greater of thirty-five times the state minimum hourly wage or eighty percent of disposable earnings. RCW 6.27.150(4)."
+          },
+          {
+            "p": "For private student loan debt the debtor keeps the greater of fifty times the highest minimum wage in the state or eighty-five percent of disposable earnings. RCW 6.27.150(3). On a court order for spousal maintenance, other than a mandatory wage assignment, half of disposable earnings is exempt. RCW 6.27.150(2)."
+          },
+          {
+            "p": "The statute gives multipliers rather than dollar amounts because the minimum wage it points to changes over time. The employer does the arithmetic, whatever the pay period, and pays the exempt amount to the employee. RCW 6.27.150(5), (6)."
+          }
+        ]
+      },
+      {
+        "heading": "How much is protected in a garnished bank account?",
+        "paras": [
+          {
+            "p": "The protected amount turns on the kind of debt. As RCW 6.15.010(1)(d)(iii)(A) reads in November 2026, bank accounts and securities are exempt up to $2,000 on a consumer debt judgment, all of it automatically protected. Private student loan debt carries a $2,500 limit, with $1,000 automatically protected. Any other debt leaves $500, automatically protected."
+          },
+          {
+            "p": "The bank applies the automatic protection without any claim from the debtor. Above the automatically protected amount, as on private student loan debt, the exemption has to be claimed. If the accounts total no more than the protected amount, the bank releases everything and holds nothing. If they total more, it releases at least that amount and holds no more than the writ states. RCW 6.27.100(1). Married persons and domestic partners with documented community funds are measured against double the amount. RCW 6.27.100(1), (3)(b)."
+          },
+          {
+            "p": "The figures will move. Beginning July 1, 2027, the Department of Revenue adjusts them every three years to track the consumer price index, rounded to the nearest $25. RCW 6.15.010(1)(d)(iii)(B). A writ uses the figure as adjusted and published. RCW 6.27.100(3)(a)."
+          },
+          {
+            "p": "Some accounts are exempt whatever the balance. The statutory notice tells the debtor that an account holding only benefits such as Social Security, SSI, veterans' benefits, unemployment compensation or a qualified pension may be claimed as fully exempt, and a mixed account partly exempt. RCW 6.27.140(1)."
+          }
+        ]
+      },
+      {
+        "heading": "How does the debtor claim an exemption, and how fast does it move?",
+        "paras": [
+          {
+            "p": "The debtor files a claim with the clerk and mails a copy to the creditor within twenty-eight days after the date on the writ. If the writ was served on the garnishee more than seven days after its date, a claim within twenty-one days after that service is also timely. RCW 6.27.160(1). A creditor who objects must, within seven days of receiving the claim, mail the debtor a declaration of the grounds with notice of a hearing set no later than fourteen days after receipt. At that hearing the debtor carries the burden of proof, including documents showing the source and amount of the funds. The prevailing party recovers costs, and a fee if the claim or the objection was not made in good faith. RCW 6.27.160(2). A creditor who does not object must have the funds released within ten days of receiving the claim or owe the debtor fifty dollars plus actual damages. RCW 6.27.160(3). Collecting a Judgment in Washington covers the hearing in more detail."
+          }
+        ]
+      },
+      {
+        "heading": "What happens after the garnishee answers, or fails to?",
+        "paras": [
+          {
+            "p": "The garnishee has twenty days from service to answer. RCW 6.27.070(1). If the answer shows money owed to the debtor and proof of service on the debtor is on file, the court enters judgment against the garnishee for the nonexempt amount. Absent an unresolved exemption claim or a controversion, the creditor can take that judgment ex parte. RCW 6.27.250(1)(a)."
+          },
+          {
+            "p": "Either the creditor or the debtor may controvert an answer that party believes is wrong, by affidavit within twenty days after the answer is filed. RCW 6.27.210. The prevailing party recovers costs and a reasonable attorney fee, though none are taxed against the debtor when the creditor controverts. RCW 6.27.230. An answer showing nothing that no one controverts within twenty days discharges the garnishee. RCW 6.27.240."
+          },
+          {
+            "sub": "No answer at all"
+          },
+          {
+            "p": "A garnishee that never answers risks a default judgment for the creditor's full unpaid judgment, whether or not it owed the debtor anything, after at least ten days' notice. RCW 6.27.100(1); RCW 6.27.200. The amount is not final. Within seven days after being served with the first writ to enforce that default, the garnishee may move to reduce the judgment. The reduced amount is the nonexempt funds it actually held plus any nonexempt earnings under the lien, or one hundred dollars, whichever is more. The creditor then recovers a reasonable fee for responding. RCW 6.27.200."
+          }
+        ]
+      },
+      {
+        "heading": "Where this goes wrong",
+        "paras": [
+          {
+            "p": "The writ goes out without the answer form or, on a writ other than a wage lien, the twenty dollar check. Service is invalid without them, and everything after service rests on that defect."
+          },
+          {
+            "p": "The bank writ leaves out the account number, tax identification number, or residence and occupation. Service is incomplete, and the bank owes nothing for funds it fails to find."
+          },
+          {
+            "p": "A consumer debt judgment goes out on a writ that does not say consumer debt. The wage exemption and the bank figures both differ for consumer debt, and the garnishee follows the writ. The debtor is left to claim the difference. RCW 6.27.160(1)."
+          },
+          {
+            "p": "The creditor assumes one wage writ will pay the judgment. The lien ends with the payroll period closing on or before day sixty, and nobody serves the next writ."
+          },
+          {
+            "p": "The judgment is paid from another source and the garnishment stays up. On written demand the creditor has twenty days to dismiss the garnishment. If the garnishee is still holding funds after that, the creditor owes the debtor one hundred dollars plus costs and damages. RCW 6.27.320."
+          }
+        ]
+      },
+      {
+        "heading": "What a lawyer does here",
+        "paras": [
+          {
+            "p": "Most of it is getting the paper right the first time. That means the right form for the kind of debt, a correct hold amount, the right branch, and a complete service packet. The debtor's copies go out the same day. After that the work is a calendar. Twenty days for the answer, twenty-eight for an exemption claim, seven to object, ten to release, twenty to controvert, and a second answer near the end of each wage lien."
+          },
+          {
+            "p": "I am an independent attorney in downtown Spokane, at 601 W. 1st Ave., Suite 1400. My practice is civil litigation, real estate, land use, and business and regulatory work, and judgment collection and enforcement is handled alongside it, in Washington superior and district courts, most often in Spokane, Klickitat, Kittitas, Benton, Franklin and Yakima counties. I am admitted in Washington, WSBA #55307, and in Oregon, OSB #242384, which is directly relevant here, because judgments cross that state line in both directions. I represent clients throughout Washington."
+          }
+        ]
+      },
+      {
+        "heading": "If you are holding a judgment and know where the debtor works or banks",
+        "paras": [
+          {
+            "p": "If you hold a Washington judgment and know the debtor's employer or bank, my office offers a free initial consultation by appointment in downtown Spokane. Bring the judgment itself, or the county and the cause number, and what you know about where the debtor is paid and where he banks, because a writ reaches only the garnishee it names correctly."
+          }
+        ]
+      },
+      {
+        "heading": "Disclaimer",
+        "paras": [
+          {
+            "p": "This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer."
+          }
+        ]
+      }
+    ],
+    "words": 2393,
+    "minutes": 11,
+    "related": [
+      "collecting-a-judgment-washington",
+      "foreign-country-judgment-washington",
+      "creditor-rights-debtor-bankruptcy"
+    ]
+  },
+  {
+    "slug": "creditor-rights-debtor-bankruptcy",
+    "title": "My Debtor Filed Bankruptcy: What Happens to My Judgment or Claim in Washington?",
+    "titleTag": "Creditor Rights in Bankruptcy, Spokane WA | Justin D. Leigh",
+    "practiceArea": "Judgment Collection and Enforcement",
+    "published": "2026-11-29",
+    "description": "Your debtor filed bankruptcy in Washington. The automatic stay, the proof of claim deadline, judgment liens and the 60-day fraud deadline creditors miss.",
+    "lede": "You won the judgment, the garnishment was finally lined up, and then a notice arrived from the bankruptcy court. The debtor is the contractor who took your deposit and never came back. The notice says a chapter 7 case is open, gives a date for a meeting of creditors, and tells you not to file a claim yet. Most creditors read that page as the end of the matter. Whether that debt can survive turns on a deadline that runs 60 days from the meeting date printed on that same page.",
+    "intro": [
+      "Bankruptcy is federal law. Title 11 of the United States Code sets the rights, and the Federal Rules of Bankruptcy Procedure set the clocks. Washington law still matters, because a debtor's exemptions and a creditor's judgment lien both start as state law. Washington has two bankruptcy courts, one for each federal district. 28 U.S.C. 128, 151. The Eastern District's court sits in Spokane.",
+      "How a Washington judgment lasts, accrues interest and becomes a lien outside bankruptcy is covered in Collecting a Judgment in Washington. Garnishment and foreign-country judgments have their own articles."
+    ],
+    "sections": [
+      {
+        "heading": "What does the automatic stay stop?",
+        "paras": [
+          {
+            "p": "Nearly everything a collecting creditor does. The petition operates as a stay of a lawsuit against the debtor on a prepetition claim, the enforcement of a prepetition judgment, any act to create, perfect or enforce a lien against property of the estate, any act to collect a prepetition claim, and setoff. 11 U.S.C. 362(a)(1), (2), (4), (6), (7). A pending garnishment, a scheduled sheriff's sale and a supplemental proceedings examination all stop."
+          },
+          {
+            "p": "The stay does not reach a criminal prosecution, or the establishment or modification of a domestic support order. 11 U.S.C. 362(b)(1), (2). The stay of acts other than those against estate property ends when the case is closed or dismissed, or, in an individual's chapter 7 case or a chapter 13 case, when a discharge is granted or denied. 11 U.S.C. 362(c)(2). A creditor may seek relief from the stay for cause. 11 U.S.C. 362(d)(1)."
+          },
+          {
+            "sub": "The cost of ignoring the stay"
+          },
+          {
+            "p": "An individual injured by any willful violation of the stay shall recover actual damages, including costs and attorneys' fees, and in appropriate circumstances may recover punitive damages. 11 U.S.C. 362(k)(1). The day you learn of the filing, stop every collection step, including a garnishment already served."
+          }
+        ]
+      },
+      {
+        "heading": "Do I need to file a proof of claim, and by when?",
+        "paras": [
+          {
+            "p": "Unless another rule provides otherwise, every creditor must file a proof of claim for the claim to be allowed. Fed. R. Bankr. P. 3002(a)."
+          },
+          {
+            "p": "In a voluntary chapter 7 case and in a chapter 13 case, a proof of claim is timely if filed within 70 days after the order for relief. Fed. R. Bankr. P. 3002(c). In a voluntary case the filing of the petition is the order for relief. 11 U.S.C. 301(b). On objection, a late claim is disallowed except where the Code or the rules permit late filing. 11 U.S.C. 502(b)(9). In chapter 13 a late claim is doubly costly, because the discharge at the end of the plan reaches claims disallowed under section 502. 11 U.S.C. 1328(a)."
+          },
+          {
+            "sub": "Why the chapter 7 notice says not to file"
+          },
+          {
+            "p": "If the schedules show no assets to pay a dividend, the notice of the meeting of creditors may say that filing proofs of claim is unnecessary and that further notice will follow if assets turn up. Fed. R. Bankr. P. 2002(e). If the trustee later finds money, the clerk must give at least 90 days' notice of a deadline to file. Fed. R. Bankr. P. 3002(c)(5). That instruction concerns the proof of claim alone. The dischargeability deadline below runs anyway."
+          }
+        ]
+      },
+      {
+        "heading": "Am I a secured creditor or an unsecured one?",
+        "paras": [
+          {
+            "p": "An allowed claim secured by a lien on estate property is a secured claim to the extent of the value of the creditor's interest in that property, and an unsecured claim for the rest. 11 U.S.C. 506(a)(1)."
+          },
+          {
+            "p": "A judgment is not automatically a lien. In Washington it binds the debtor's nonexempt real estate as RCW 4.56.190 and 4.56.200 provide, and personal property is held only from the time it is actually levied upon. RCW 4.56.190. A creditor whose judgment never became a lien usually enters the bankruptcy unsecured."
+          },
+          {
+            "sub": "Liens pass through bankruptcy"
+          },
+          {
+            "p": "The chapter 7 discharge releases the debtor from prepetition debts. 11 U.S.C. 727(b). A lien is treated differently. Exempt property remains liable for a debt secured by a lien that was not avoided under 522(f) or the other avoidance sections listed, and that is not void under section 506(d). 11 U.S.C. 522(c)(2)(A). Section 506(d) does not void a lien merely because nobody filed a proof of claim, and the rules repeat the point. 11 U.S.C. 506(d)(2); Fed. R. Bankr. P. 3002(a). That is what lawyers mean by saying liens pass through bankruptcy. The personal debt goes, and a lien nobody avoided stays on the property."
+          }
+        ]
+      },
+      {
+        "heading": "Can the debtor wipe out my judgment lien on the house?",
+        "paras": [
+          {
+            "p": "Sometimes. The debtor may avoid a judicial lien on the debtor's interest in property to the extent the lien impairs an exemption, unless the lien secures a domestic support obligation. 11 U.S.C. 522(f)(1)(A). A judicial lien is one obtained by judgment, levy, sequestration or other legal or equitable process. 11 U.S.C. 101(36). A deed of trust, a lien created by agreement, is not one. 11 U.S.C. 101(51)."
+          },
+          {
+            "p": "The test is arithmetic. A lien impairs an exemption to the extent that the lien, plus all other liens on the property, plus the exemption the debtor could claim, exceeds the value the debtor's interest would have with no liens. 11 U.S.C. 522(f)(2)(A). Take a house worth $400,000, a $250,000 deed of trust, a $60,000 judgment lien and, for the example, a $125,000 exemption. The three add to $435,000, which is $35,000 more than the house is worth. The debtor can avoid $35,000 of the judgment lien, and $25,000 survives."
+          },
+          {
+            "sub": "Where Washington's homestead comes in"
+          },
+          {
+            "p": "An individual debtor exempts property under either the federal list in 522(d) or the applicable state law, and the federal list is available unless that state law specifically does not authorize the choice. 11 U.S.C. 522(b)(1), (2), (3). Washington's exemption statutes refer to a spouse who takes the 522(d) list. RCW 6.13.080(3); RCW 6.15.050(8)."
+          },
+          {
+            "p": "A debtor using Washington's exemptions claims a homestead worth the greater of $125,000 or the county median sale price of a single-family home in the preceding calendar year. RCW 6.13.030(1). In bankruptcy that exemption is fixed on the petition date, and appreciation during the case is exempt too. RCW 6.13.070(2). In a county with a high median price, the arithmetic above can avoid a judgment lien on the house entirely."
+          },
+          {
+            "p": "Unless a party in interest objects, the property on the debtor's list of exemptions is exempt. 11 U.S.C. 522(l). An objection is due within 30 days after the meeting of creditors concludes. Fed. R. Bankr. P. 4003(b)(1)."
+          }
+        ]
+      },
+      {
+        "heading": "What can I ask at the meeting of creditors?",
+        "paras": [
+          {
+            "p": "The 341 meeting is not a court hearing. The United States trustee convenes and presides, and the judge may not attend. 11 U.S.C. 341(a), (c). In chapter 7 it is set 21 to 40 days after the order for relief, and in chapter 13, 21 to 50. Fed. R. Bankr. P. 2003(a)(1)."
+          },
+          {
+            "p": "The debtor must submit to examination under oath, and creditors may examine the debtor. 11 U.S.C. 343. Useful questions go to what the schedules leave out: transfers to relatives before the filing, a business still running, vehicles or tools that appear nowhere, and the facts behind your own debt. The first date set for this meeting, not the date a continued meeting ends, starts both 60-day clocks below."
+          }
+        ]
+      },
+      {
+        "heading": "Can my debt survive the discharge? The 60-day deadline",
+        "paras": [
+          {
+            "p": "Three exceptions to discharge matter most to a cheated creditor. The first covers money, property, services or credit obtained by false pretenses, a false representation or actual fraud, or by a materially false written financial statement the creditor reasonably relied on and the debtor made with intent to deceive. 11 U.S.C. 523(a)(2)(A), (B). The second covers fraud or defalcation while acting in a fiduciary capacity, embezzlement or larceny. 11 U.S.C. 523(a)(4). The third covers willful and malicious injury by the debtor to another entity or its property. 11 U.S.C. 523(a)(6)."
+          },
+          {
+            "p": "None of the three protects itself. The debtor shall be discharged from a debt of those kinds unless, on the creditor's request and after notice and a hearing, the court determines the debt to be excepted. 11 U.S.C. 523(c)(1). The request is a complaint, governed by the adversary proceeding rules, and it must be filed within 60 days after the first date set for the 341 meeting. Fed. R. Bankr. P. 4007(c), (e). The court may extend that time for cause, but only on a motion filed before the time expires."
+          },
+          {
+            "p": "This is the deadline creditors miss. A state court fraud judgment does not file the complaint for you. Other dischargeability complaints may be filed at any time. Fed. R. Bankr. P. 4007(b). A debt of these kinds that was never scheduled, where the creditor had neither notice nor actual knowledge of the case in time to sue, is not discharged. 11 U.S.C. 523(a)(3)(B). A creditor who loses a fraud complaint on a consumer debt can owe the debtor's costs and fees if the creditor's position was not substantially justified. 11 U.S.C. 523(d)."
+          },
+          {
+            "sub": "Chapter 13 is different"
+          },
+          {
+            "p": "The discharge after a completed chapter 13 plan excepts debts of the 523(a)(2) and (a)(4) kinds but not (a)(6). In its place it excepts only restitution or damages awarded in a civil action for willful or malicious injury that caused personal injury or death. 11 U.S.C. 1328(a)(2), (4). Willful and malicious damage to property can survive chapter 7 and still be discharged in chapter 13."
+          }
+        ]
+      },
+      {
+        "heading": "Can I object to the debtor's discharge altogether?",
+        "paras": [
+          {
+            "p": "In chapter 7, yes. A dischargeability complaint saves one debt. An objection under section 727 asks the court to deny any discharge at all. The grounds include hiding or transferring property within a year before the filing to hinder, delay or defraud a creditor, unjustified failure to keep records, a knowing and fraudulent false oath, and an unexplained loss of assets. 11 U.S.C. 727(a)(2) to (5). A creditor may object, and the complaint is due within the same 60 days. 11 U.S.C. 727(c)(1); Fed. R. Bankr. P. 4004(a)(1)."
+          }
+        ]
+      },
+      {
+        "heading": "What if the debtor filed chapter 13?",
+        "paras": [
+          {
+            "p": "A party in interest may object to confirmation of the plan. 11 U.S.C. 1324(a). Unless the court orders otherwise, the objection must be filed and served at least 7 days before the confirmation hearing. Fed. R. Bankr. P. 3015(f)(1). The plan must be proposed in good faith and must pay each unsecured claim at least its chapter 7 liquidation value. 11 U.S.C. 1325(a)(3), (4). If an unsecured creditor objects, the plan must pay that claim in full or commit all of the debtor's projected disposable income for the commitment period to unsecured creditors. 11 U.S.C. 1325(b)(1)."
+          }
+        ]
+      },
+      {
+        "heading": "Where this goes wrong",
+        "paras": [
+          {
+            "p": "The no-asset notice is read as permission to do nothing. It says a proof of claim is unnecessary for now. It says nothing about the 523(c) complaint, and a creditor who waits for a second notice can lose a fraud claim to the discharge by default."
+          },
+          {
+            "p": "The creditor waits for the continued meeting. Both 60-day periods run from the first date set, and an extension motion has to be filed before the deadline passes."
+          },
+          {
+            "p": "The recorded judgment lien is treated as safe. Recording perfects the lien. It does not shield the lien from 522(f) where the lien impairs the debtor's exemption."
+          }
+        ]
+      },
+      {
+        "heading": "What a lawyer does here",
+        "paras": [
+          {
+            "p": "Most of the work is a calendar built the day the notice arrives: the meeting date, the claims deadline, the 60-day dischargeability and discharge deadlines, and in chapter 13 the confirmation objection date. Then the schedules are read against what the creditor knows, and the facts of the debt against 523(a)(2), (4) or (6). A complaint under section 523 is a federal lawsuit, and it has to be ready inside about two months."
+          },
+          {
+            "p": "I am an independent attorney in downtown Spokane, at 601 W. 1st Ave., Suite 1400. My practice is civil litigation, real estate, land use, and business and regulatory work, and judgment collection and enforcement is handled alongside it, in Washington superior and district courts, most often in Spokane, Klickitat, Kittitas, Benton, Franklin and Yakima counties. I am admitted in Washington, WSBA #55307, and in Oregon, OSB #242384. I represent clients throughout Washington."
+          }
+        ]
+      },
+      {
+        "heading": "If your debtor has filed bankruptcy",
+        "paras": [
+          {
+            "p": "If you hold a judgment or an unpaid claim against someone who has filed bankruptcy, my office offers a free initial consultation by appointment in downtown Spokane. Bring the notice from the bankruptcy court, because the first date set for the meeting of creditors is printed on it, and that date starts the clock that matters most."
+          }
+        ]
+      },
+      {
+        "heading": "Disclaimer",
+        "paras": [
+          {
+            "p": "This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer."
+          }
+        ]
+      }
+    ],
+    "words": 2207,
+    "minutes": 10,
+    "related": [
+      "collecting-a-judgment-washington",
+      "foreign-country-judgment-washington",
+      "wage-bank-garnishment-washington"
+    ]
   }
 ]

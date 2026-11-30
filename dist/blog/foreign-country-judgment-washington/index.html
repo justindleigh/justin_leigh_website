@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Foreign-Country Judgments, Spokane WA | Justin D. Leigh</title>
+    <meta name="description" content="How a money judgment from Canada or another country gets recognized and enforced in Washington under chapter 6.40A RCW. A Spokane lawyer explains.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-Bn5u_CrQ.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-DwNH9erH.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/foreign-country-judgment-washington">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/foreign-country-judgment-washington">
+  <meta property="og:title" content="Foreign-Country Judgments, Spokane WA | Justin D. Leigh">
+  <meta property="og:description" content="How a money judgment from Canada or another country gets recognized and enforced in Washington under chapter 6.40A RCW. A Spokane lawyer explains.">
+  <meta name="twitter:title" content="Foreign-Country Judgments, Spokane WA | Justin D. Leigh">
+  <meta name="twitter:description" content="How a money judgment from Canada or another country gets recognized and enforced in Washington under chapter 6.40A RCW. A Spokane lawyer explains.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Enforcing a Canadian or Other Foreign-Country Judgment in Washington: Recognition Comes First","description":"How a money judgment from Canada or another country gets recognized and enforced in Washington under chapter 6.40A RCW. A Spokane lawyer explains.","url":"https://www.justindleigh.com/blog/foreign-country-judgment-washington","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/foreign-country-judgment-washington"},"datePublished":"2026-10-04","dateModified":"2026-11-30","wordCount":2192,"inLanguage":"en-US","articleSection":"Judgment Collection and Enforcement","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-8 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm group-hover:bg-gold/10 transition-colors">JL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/book" data-discover="true">Book a Call</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Enforcing a Canadian or Other Foreign-Country Judgment in Washington: Recognition Comes First</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>10 min read</span><span class="text-white/20">·</span><time datetime="2026-11-29">November 29, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">You sued a contractor in British Columbia and won. The judgment says he owes you $85,000, and he has since moved his trucks and his family to Spokane Valley. You have a certified copy, and you expect to hand it to the Spokane County clerk the way you would a judgment from Idaho. That filing will not work. A judgment from another country cannot be enforced in Washington until a Washington court, usually in a lawsuit of its own, decides to recognize the judgment.</p><p class="text-white/75 text-base leading-relaxed mb-5">Washington handles judgments from outside the state on two separate tracks. A judgment from another state or from a federal court travels under chapter 6.36 RCW, and the creditor may file it with a clerk. A judgment from another country travels under chapter 6.40A RCW, the Uniform Foreign-Country Money Judgments Recognition Act, and the creditor has to ask a court to recognize the judgment. RCW 6.40A.901.</p><p class="text-white/75 text-base leading-relaxed mb-5">This page covers the second track. Once a judgment is recognized, collecting it is the same work as collecting any Washington judgment, and the firm's article on collecting a judgment in Washington walks through that work.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What counts as a foreign-country judgment?</h2><p class="text-white/75 text-base leading-relaxed mb-5">A foreign-country judgment is a judgment of a court of a foreign country. RCW 6.40A.010(2). The definition of foreign country works by exclusion. It means any government other than the United States, a state, district, commonwealth, territory or insular possession of the United States, or any other government whose judgments Washington first evaluates under the full faith and credit clause. RCW 6.40A.010(1). A judgment from a court in British Columbia, Alberta, Mexico or England falls on this side of the line.</p><p class="text-white/75 text-base leading-relaxed mb-5">The act does not reach everything those courts issue. It applies to a foreign-country judgment to the extent the judgment grants or denies recovery of a sum of money and, under the law of the country where it was rendered, is final, conclusive and enforceable. RCW 6.40A.020(1). An order to do or stop doing something is outside the act, and a money judgment that is not yet final, conclusive and enforceable where it was rendered is outside the act as well. The words "or denies" matter too. A defendant who won abroad holds a foreign-country judgment and can raise that judgment if the same claim is filed again here.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Why can't I just file a Canadian judgment with the county clerk?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Because the filing statute does not cover one. Chapter 6.36 RCW lets a creditor file an authenticated copy of a foreign judgment with the clerk of any superior court, and the clerk treats the filing as a Washington superior court judgment. RCW 6.36.025(1). In that chapter, though, "foreign judgment" means a judgment, decree or order of a court of the United States or of any state or territory that is entitled to full faith and credit in this state. RCW 6.36.010(1). A judgment from Canada or Mexico is not entitled to full faith and credit.</p><p class="text-white/75 text-base leading-relaxed mb-5">Chapter 6.40A RCW requires a lawsuit instead. If recognition is sought as an original matter, the issue is raised by filing an action seeking recognition of the foreign-country judgment. RCW 6.40A.050(1). That is a civil case in its own right, with a defendant who gets to respond, and under the act the foreign judgment becomes enforceable here when the court finds the judgment entitled to recognition. RCW 6.40A.060.</p><p class="text-white/75 text-base leading-relaxed mb-5">A pending case offers a shorter path. If recognition is sought in an action already pending, the issue may be raised by counterclaim, cross-claim or affirmative defense. RCW 6.40A.050(2).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Does the court have to recognize the judgment, and who proves what?</h2><p class="text-white/75 text-base leading-relaxed mb-5">As a rule, yes. Except as the act itself provides, a court of this state shall recognize a foreign-country judgment to which the chapter applies. RCW 6.40A.030(1). None of the grounds for refusing recognition is that the foreign court got the facts or the law wrong.</p><p class="text-white/75 text-base leading-relaxed mb-5">The burden is split. The party seeking recognition has the burden of establishing that the chapter applies, meaning a money judgment that is final, conclusive and enforceable where it was rendered and not one of the excluded kinds. RCW 6.40A.020(3). The party resisting recognition has the burden of establishing that a ground for nonrecognition exists. RCW 6.40A.030(4).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What can the debtor raise against recognition?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The act sorts the defenses into two lists. On the first, the court has no choice. On the second, the court may refuse but is not required to.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">Grounds that require the court to refuse</h3><p class="text-white/75 text-base leading-relaxed mb-5">A court of this state may not recognize a foreign-country judgment rendered under a judicial system that does not provide impartial tribunals or procedures compatible with due process of law. Nor may the court recognize a judgment from a foreign court that lacked personal jurisdiction over the defendant or jurisdiction over the subject matter. RCW 6.40A.030(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">On personal jurisdiction, the act limits the argument. A judgment may not be refused recognition for lack of personal jurisdiction if the defendant was personally served in the foreign country, appeared voluntarily other than to protect seized property or contest jurisdiction, or agreed before the case began to submit to that court's jurisdiction over the subject matter involved. The same holds if the defendant was domiciled there when the case began, or was a business organized there or with its principal place of business there. A business office there suffices when the claim arose out of business done through that office, as does driving or flying there when the claim arose out of that operation. RCW 6.40A.040(1). The list is not exclusive. RCW 6.40A.040(2).</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">Grounds that allow the court to refuse</h3><p class="text-white/75 text-base leading-relaxed mb-5">A court of this state need not recognize a foreign-country judgment on any of eight further grounds. RCW 6.40A.030(3). Two concern the defendant's chance to be heard: no notice of the foreign proceeding in time to defend, or fraud that deprived the losing party of an adequate opportunity to present its case. Two concern the judgment itself: a judgment or underlying claim repugnant to the public policy of Washington or of the United States, or a conflict with another final and conclusive judgment.</p><p class="text-white/75 text-base leading-relaxed mb-5">The other four concern where and how the case was heard. The foreign case may have been contrary to the parties' agreement to resolve the dispute elsewhere. Where jurisdiction rested only on personal service, the foreign court may have been a seriously inconvenient forum. The circumstances may raise substantial doubt about the integrity of the rendering court with respect to the judgment. Or the specific proceeding may not have been compatible with due process.</p><p class="text-white/75 text-base leading-relaxed mb-5">Due process appears on both lists for a reason. The mandatory ground looks at the foreign judicial system as a whole. The discretionary ground looks at the one proceeding that produced this judgment.</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=foreign-country-judgment-washington&amp;area=Judgment%20Collection%20and%20Enforcement" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How long do I have to bring a recognition action?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Possibly less time than the statute's number suggests. An action to recognize a foreign-country judgment must be commenced within the earlier of two periods: the time during which the judgment is effective in the foreign country, or fifteen years from the date the judgment became effective there. RCW 6.40A.080.</p><p class="text-white/75 text-base leading-relaxed mb-5">Fifteen years is a ceiling, not a promise. If the country or province that issued the judgment lets the judgment lapse sooner, the Washington deadline lapses on the same day. The chapter applies to all actions commenced on or after July 26, 2009, in which recognition of a foreign-country judgment is raised. RCW 6.40A.902.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What if the debtor appeals in the foreign country?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The Washington court may pause. If a party establishes that an appeal from a foreign-country judgment is pending or will be taken, the court may stay any proceedings on the judgment until the appeal is concluded, the time for appeal expires, or the appellant has had sufficient time to prosecute the appeal and has not prosecuted the appeal. RCW 6.40A.070.</p><p class="text-white/75 text-base leading-relaxed mb-5">The word is "may." A stay is for the court to decide, not a right the debtor holds, and the last condition keeps an idle appeal abroad from holding the Washington case open indefinitely.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What happens after the court recognizes the judgment?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The judgment then works like a Washington judgment. To the extent a recognized foreign-country judgment grants or denies recovery of a sum of money, the judgment is conclusive between the parties to the same extent as a sister-state judgment entitled to full faith and credit. The judgment is also enforceable in the same manner and to the same extent as a judgment rendered in this state. RCW 6.40A.060.</p><p class="text-white/75 text-base leading-relaxed mb-5">From there the work is the work of any Washington judgment: the lien on real property, execution, supplemental proceedings to find assets, and the debtor's exemptions. The firm's article on collecting a judgment in Washington covers each of those. Garnishing wages and bank accounts has its own article. If the debtor files bankruptcy, the article on a creditor's rights in a debtor's bankruptcy explains what changes.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What about foreign tax judgments, fines, support and divorce?</h2><p class="text-white/75 text-base leading-relaxed mb-5">They are outside the act, even when they order payment of money. The chapter does not apply to a foreign-country judgment to the extent the judgment is a judgment for taxes, a fine or other penalty, or a judgment for divorce, support or maintenance or other judgment rendered in connection with domestic relations. RCW 6.40A.020(2).</p><p class="text-white/75 text-base leading-relaxed mb-5">Outside the act is not the same as unenforceable. The chapter does not prevent recognition, under principles of comity or otherwise, of a foreign-country judgment outside its scope. RCW 6.40A.090. What the excluded judgment loses is the statute's structure: mandatory recognition, defined defenses and defined burdens.</p><p class="text-white/75 text-base leading-relaxed mb-5">Support orders from another country have their own statute, the Uniform Interstate Family Support Act, chapter 26.21A RCW. That chapter defines a foreign support order as a support order of a foreign tribunal and defines registering as recording or filing an order from another state or a foreign country in a Washington tribunal. RCW 26.21A.010(6), (21). Its definition of foreign country is narrower. The country must authorize support orders and must also be a declared foreign reciprocating country, have a reciprocal arrangement with Washington, have substantially similar procedures, or be a country where the 2007 Hague child support convention is in force with respect to the United States. RCW 26.21A.010(5).</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">The foreign judgment goes to the clerk like a sister-state judgment. Someone who has filed Oregon and Idaho judgments under chapter 6.36 RCW follows the same steps with a Canadian one, but that chapter covers only judgments entitled to full faith and credit. The months lost waiting on a filing that could not work come out of the limitation period.</p><p class="text-white/75 text-base leading-relaxed mb-5">The fifteen years is treated as the deadline. The action must be commenced within the earlier of fifteen years or the time the judgment stays effective where it was issued. A creditor who counts only to fifteen can find the shorter period already gone.</p><p class="text-white/75 text-base leading-relaxed mb-5">A default judgment is brought here with no thought about notice. A judgment entered abroad after thin service is exposed under the notice ground and sometimes under personal jurisdiction. The proof of service and of the debtor's ties to the foreign country belongs in hand before the complaint is filed.</p><p class="text-white/75 text-base leading-relaxed mb-5">Recognition is treated as the finish line. A recognized judgment is enforceable, and nothing more happens until somebody finds the assets and enforces the judgment against them.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">The first job is fitting the judgment to the right statute: whether it is a money judgment, whether it is final, conclusive and enforceable where it was entered, and whether it is one of the excluded kinds. That answer decides whether the case runs under chapter 6.40A RCW, chapter 26.21A RCW or principles of comity.</p><p class="text-white/75 text-base leading-relaxed mb-5">The second job is the calendar, which means learning how long the judgment stays effective where it was issued and filing well inside the earlier date. The third is the record. The complaint and its evidence have to carry the creditor's burden on finality and enforceability and anticipate the defenses the debtor must prove. After recognition, the work becomes ordinary Washington collection.</p><p class="text-white/75 text-base leading-relaxed mb-5">I am an independent attorney in downtown Spokane, at 601 W. 1st Ave., Suite 1400. My practice is civil litigation, real estate, land use, and business and regulatory work, and judgment collection and enforcement is handled alongside it, in Washington superior and district courts, most often in Spokane, Klickitat, Kittitas, Benton, Franklin and Yakima counties. I am admitted in Washington, WSBA #55307, and in Oregon, OSB #242384. I represent clients throughout Washington.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">If you hold a judgment from another country</h2><p class="text-white/75 text-base leading-relaxed mb-5">If you hold a judgment from Canada or another country against someone who now lives or owns property in Washington, my office offers a free initial consultation by appointment in downtown Spokane. Bring the judgment itself and the date it was entered, because the time limit on recognition is measured from when the judgment took effect where it was issued.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/collecting-a-judgment-washington" data-discover="true">Collecting a Judgment in Washington: The Ten-Year Clock and the Ninety-Day Window</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/wage-bank-garnishment-washington" data-discover="true">Wage and Bank Garnishment in Washington: What the Writ Reaches and What the Debtor Keeps</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/creditor-rights-debtor-bankruptcy" data-discover="true">My Debtor Filed Bankruptcy: What Happens to My Judgment or Claim in Washington?</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=foreign-country-judgment-washington&amp;area=Judgment%20Collection%20and%20Enforcement" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-7 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs">JL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>
