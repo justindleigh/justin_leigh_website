@@ -33,6 +33,7 @@ const OFFICE = "601 W. 1st Ave., Suite 1400, Spokane";
 const MATTERS = [
   "Real estate or land use",
   "Estate planning or probate",
+  "Personal injury",
   "Civil litigation",
   "Employment",
   "Family law",
