@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Do I Need a Lawyer After a Car Accident? | Justin D. Leigh</title>
+    <meta name="description" content="Do I need a lawyer after a car accident in Washington? When you may not, when you likely do, fault when rear-ended, and how injury lawyers are paid.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-6T-6DJVZ.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-DwNH9erH.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/do-i-need-a-lawyer-car-accident-washington">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/do-i-need-a-lawyer-car-accident-washington">
+  <meta property="og:title" content="Do I Need a Lawyer After a Car Accident? | Justin D. Leigh">
+  <meta property="og:description" content="Do I need a lawyer after a car accident in Washington? When you may not, when you likely do, fault when rear-ended, and how injury lawyers are paid.">
+  <meta name="twitter:title" content="Do I Need a Lawyer After a Car Accident? | Justin D. Leigh">
+  <meta name="twitter:description" content="Do I need a lawyer after a car accident in Washington? When you may not, when you likely do, fault when rear-ended, and how injury lawyers are paid.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Do I Need a Lawyer After a Car Accident in Washington? An Honest Answer","description":"Do I need a lawyer after a car accident in Washington? When you may not, when you likely do, fault when rear-ended, and how injury lawyers are paid.","url":"https://www.justindleigh.com/blog/do-i-need-a-lawyer-car-accident-washington","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/do-i-need-a-lawyer-car-accident-washington"},"datePublished":"2026-10-04","dateModified":"2026-12-01","wordCount":2122,"inLanguage":"en-US","articleSection":"Personal Injury","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-8 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm group-hover:bg-gold/10 transition-colors">JL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/book" data-discover="true">Book a Call</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Do I Need a Lawyer After a Car Accident in Washington? An Honest Answer</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>9 min read</span><span class="text-white/20">·</span><time datetime="2026-12-01">December 1, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">You were stopped at the light on Monroe when a pickup ran into the back of your car. The bumper is cracked, your neck is stiffer on day three than it was at the scene, and the other driver's insurer has already called to say its driver accepts responsibility. One friend tells you to get a lawyer, and another says a lawyer will only take a cut of money the insurer was going to pay anyway. Do you need a lawyer after a car accident like this one? The honest answer turns less on who caused the crash than on whether you were hurt, how far the injury reaches, and what you would be asked to sign away.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Do I need a lawyer after a car accident in Washington?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Not always. No Washington law requires a lawyer to make or settle an insurance claim, and a crash in which nobody was hurt can end with two insurers sorting out the cars. A lawyer is worth calling when the claim carries something you cannot measure yet, or something you could lose by handling the claim alone.</p><p class="text-white/75 text-base leading-relaxed mb-5">Three questions sort most crashes. Were you or anyone in your car hurt, even mildly? Is fault disputed, or shared among several drivers? Is anyone other than an ordinary insured driver involved, such as a commercial truck, a government vehicle, or a driver with little or no insurance? A no to all three usually means a property claim you can manage yourself. A yes to any of them is the point at which a consultation is worth the hour.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Car accident with no injuries: can I handle the claim myself?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Usually, yes. When nobody was hurt, the claim is about the car: repair or replacement, a rental, towing and storage, and your deductible. Those losses have receipts and estimates, and they are known within weeks. Your own collision coverage, if you carry it, may pay for repairs first, or you can claim directly against the other driver's insurer.</p><p class="text-white/75 text-base leading-relaxed mb-5">The deadline is generous. RCW 4.16.080(2) sets three years for an action for "taking, detaining, or injuring personal property," the same subsection that governs an injury to the person. The paperwork carries more risk. A property damage check sometimes arrives with a release, and a release written broadly enough can reach more than the car. Read every release before signing, and if the wording mentions bodily injury or all claims, stop and ask.</p><p class="text-white/75 text-base leading-relaxed mb-5">One caution about "no injuries." Pain can show up a day or two later, and "I'm fine" at the scene settles nothing. If pain appears, see a doctor, tell the insurer, and treat the claim as an injury claim from then on.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Can I take a car accident claim to small claims court?</h2><p class="text-white/75 text-base leading-relaxed mb-5">For a modest property loss, often yes. Every Washington district court has a small claims department under chapter 12.40 RCW. RCW 12.40.010 limits the department to claims for money only, up to ten thousand dollars when the person suing is a natural person and five thousand dollars in other cases. Filing takes a sworn claim under RCW 12.40.050 and a thirty-five dollar fee plus any authorized surcharge under RCW 12.40.020.</p><p class="text-white/75 text-base leading-relaxed mb-5">The department is built for people without lawyers. RCW 12.40.080(1) bars any attorney from appearing or participating without the consent of the judicial officer hearing the case. Appeal rights are narrow. Under RCW 12.40.120, nobody may appeal where the amount claimed was under two hundred fifty dollars, and a party who chose small claims may not appeal if that party claimed under one thousand dollars.</p><p class="text-white/75 text-base leading-relaxed mb-5">Small claims suits a deductible, an unpaid repair bill, or a rental the other side refuses to cover. Small claims does not suit an injury whose full extent is not yet known, because the department cannot award more than its ceiling. If you were hurt as well, get advice on the injury claim before filing anything in small claims.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Why would I need a lawyer after a car accident?</h2><p class="text-white/75 text-base leading-relaxed mb-5">An injury claim is valued once, at the end, and the adjuster doing the valuing works for the insurer of the driver who hit you. The at-fault driver's insurer ordinarily pays in exchange for a release, and the release gives up the claim, including the parts of the injury nobody has measured yet. The companion article on low settlement offers covers what to do when the number is wrong.</p><p class="text-white/75 text-base leading-relaxed mb-5">Five situations make a lawyer worth calling. The first is an injury that needs more than a visit or two, or treatment that is still going. Fault that is disputed or spread across several vehicles is another. A third is a driver with minimal coverage, which brings your own underinsured motorist coverage into play, along with a PIP carrier that may seek repayment from any settlement. Commercial vehicles are a fourth, because a carrier and its records stand behind the driver. The fifth is a crash with a city, county, or state vehicle, which adds its own claim procedure and waiting period before any lawsuit.</p><p class="text-white/75 text-base leading-relaxed mb-5">Timing matters too. An insurer's first offer can arrive before the medical picture is complete. The companion article on how long a settlement takes explains why the timing turns on treatment.</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=do-i-need-a-lawyer-car-accident-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">I was rear-ended. Who is at fault?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The driver behind faces the harder question, but fault is not automatic. RCW 46.61.145(1) provides that a driver "shall not follow another vehicle more closely than is reasonable and prudent, having due regard for the speed of such vehicles and the traffic upon and the condition of the highway." A driver who could not stop in time has a hard question to answer under that statute.</p><p class="text-white/75 text-base leading-relaxed mb-5">The statute does not decide fault on its own. RCW 5.40.050 provides that the breach of a duty imposed by statute "shall not be considered negligence per se, but may be considered by the trier of fact as evidence of negligence." Driving under the influence is one of the listed exceptions, and there the breach is negligence per se. An ordinary following-too-closely violation is weighed with everything else.</p><p class="text-white/75 text-base leading-relaxed mb-5">Everything else can include the lead driver. RCW 4.22.015 requires a comparison of fault to consider "both the nature of the conduct of the parties" and "the extent of the causal relation between such conduct and the damages." A lead driver who cut in sharply, stopped for no reason, or drove with dead brake lights can expect the following driver's insurer to argue for a share of the fault. Under RCW 4.22.005, any share assigned to you "diminishes proportionately" your damages "but does not bar recovery."</p><p class="text-white/75 text-base leading-relaxed mb-5">Chain collisions add drivers. When more than one entity caused the damages, RCW 4.22.070(1) has the trier of fact assign a percentage of the total fault to every one of them, and the percentages must add up to one hundred.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Do I need a lawyer after being rear-ended?</h2><p class="text-white/75 text-base leading-relaxed mb-5">If you were not hurt, probably not. If you were hurt, a clear fault picture makes the claim simpler to prove, not simpler to value. Neck and back injuries from a rear-end crash can develop over days and weeks, and an insurer's view of them can harden early.</p><p class="text-white/75 text-base leading-relaxed mb-5">If you were rear-ended, what to do in the first days is mostly a matter of preserving what proves the injury. Photograph both vehicles before repairs. Get the report or incident number. See a doctor promptly and follow through on the treatment you are given, because RCW 4.22.015 counts an "unreasonable failure to avoid an injury or to mitigate damages" as fault. Open a PIP claim on your own policy if you carry PIP. Hold off on a recorded statement to the other driver's insurer until you know what is wrong. The companion article on the first thirty days after a crash covers each step in more detail.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How much does an injury lawyer cost?</h2><p class="text-white/75 text-base leading-relaxed mb-5">An injury lawyer may be paid by contingent fee, a percentage of what is recovered, rather than by the hour. RPC 1.5(c), Washington's rule on fees, permits a fee "contingent on the outcome of the matter" except where paragraph (d) or other law prohibits one, as in a fee contingent on securing a divorce or a contingent fee for defending a criminal case. Whatever the arrangement, RPC 1.5(a) forbids an unreasonable fee, and the factors it lists for judging reasonableness include "whether the fee is fixed or contingent."</p><p class="text-white/75 text-base leading-relaxed mb-5">I take personal injury cases on a contingent fee. My written agreement states the percentage and how case expenses are handled, as RPC 1.5(c) requires.</p><p class="text-white/75 text-base leading-relaxed mb-5">The rule puts the terms on paper. Under RPC 1.5(c)(1), a contingent fee agreement must be in a writing signed by the client. Under RPC 1.5(c)(2), the agreement must state the method by which the fee is determined, including the percentage or percentages that apply in the event of settlement, trial or appeal, the litigation and other expenses to be deducted from the recovery, and whether those expenses come out before or after the fee is calculated.</p><p class="text-white/75 text-base leading-relaxed mb-5">Taking expenses out first leaves a smaller amount for the percentage to apply to, and the agreement has to say which way the calculation runs.</p><p class="text-white/75 text-base leading-relaxed mb-5">At the end, RPC 1.5(c)(3) requires the lawyer to give the client a written statement of the outcome and, if there is a recovery, a statement showing the remittance to the client and the method of its determination. That closing statement is where the agreement's terms become numbers you can check.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Do "no win no fee" lawyers charge anything if I lose?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The phrase describes a contingent fee: the lawyer's fee depends on a recovery. The phrase does not address a distinction the rule draws between the fee and the expenses. RPC 1.5(c)(2) requires the agreement to "clearly notify the client of any expenses for which the client will be liable, whether or not the client is the prevailing party." Filing fees, records charges and deposition costs are expenses, not the fee, and the agreement must say which of them you owe if there is no recovery.</p><p class="text-white/75 text-base leading-relaxed mb-5">Ask to see the agreement before you sign, and read the percentage at each stage alongside the expense terms, including what you owe if the case does not succeed. Under RPC 1.5(b), the basis or rate of the fee and the expenses you will be responsible for must be communicated to you, preferably in writing, before or within a reasonable time after the representation begins. A consultation is the time to ask.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">The other driver's insurer says its driver accepts fault, and the injured person takes that as the end of the hard part. Fault is one question. What the injury is worth is the other.</p><p class="text-white/75 text-base leading-relaxed mb-5">A small claims case is filed for an injury before anyone knows how serious the injury is, in a department with a ten thousand dollar ceiling.</p><p class="text-white/75 text-base leading-relaxed mb-5">The lead driver in a rear-end crash assumes fault is settled and gives a recorded statement that hands the other side its argument about a sudden stop.</p><p class="text-white/75 text-base leading-relaxed mb-5">Treatment stops for a month while the PIP claim is sorted out, and the gap is later argued as a failure to mitigate under RCW 4.22.015.</p><p class="text-white/75 text-base leading-relaxed mb-5">A fee agreement is signed without reading how expenses are handled, and the closing statement is the first time the client sees the calculation.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">For an injury claim, the work starts with the facts that decide fault and value while they can still be gathered: the report, photographs, the vehicles, any video, and the treating records. Then comes the coverage, your own PIP and underinsured motorist coverage as well as the other driver's policy. A lawyer takes the adjuster's calls, keeps the claim inside its deadlines, and measures any offer against the full medical picture rather than the first month of treatment. And if the claim is one you can handle yourself, a consultation should tell you plainly.</p><p class="text-white/75 text-base leading-relaxed mb-5">I handle car and truck accident claims on a contingent fee from my office in downtown Spokane, and I represent clients throughout Washington. I am admitted in Washington, WSBA #55307, and Oregon, OSB #242384.</p><p class="text-white/75 text-base leading-relaxed mb-5">If you were hurt in a crash, I offer a free consultation by appointment at my Spokane office, 601 W. 1st Ave., Suite 1400. Bring the report or incident number, the declarations page for your own auto policy, photographs, and anything the other driver's insurer has sent you.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/car-accident-washington" data-discover="true">After a Car or Truck Crash in Washington: What the First Thirty Days Decide</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/underinsured-motorist-pip-claims-washington" data-discover="true">PIP and Underinsured Motorist Claims in Washington: When the Claim Is Against Your Own Insurer</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/personal-injury-claims-washington" data-discover="true">Personal Injury Claims in Spokane: The Deadline, Your Own Insurance, and How Fault Gets Split</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/insurance-low-settlement-offer-washington" data-discover="true">Insurance Company Offered a Low Settlement? What to Do in Washington</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/how-long-injury-settlement-takes-washington" data-discover="true">How Long Does a Car Accident Settlement Take in Washington? Treatment, Deadlines, and Who Gets Paid Back</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/injured-at-work-workers-comp-washington" data-discover="true">Injured at Work in Washington: What to Do First and What Workers' Comp Pays</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=do-i-need-a-lawyer-car-accident-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-7 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs">JL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>

@@ -32,6 +32,11 @@ const GROUPS = [
       "product-liability-washington",
       "workers-compensation-third-party-claim-washington",
       "assault-battery-civil-lawsuit-washington",
+      // Added 2026-12-01: the questions people type, not "[X] lawyer".
+      "insurance-low-settlement-offer-washington",
+      "how-long-injury-settlement-takes-washington",
+      "do-i-need-a-lawyer-car-accident-washington",
+      "injured-at-work-workers-comp-washington",
     ],
   },
   {

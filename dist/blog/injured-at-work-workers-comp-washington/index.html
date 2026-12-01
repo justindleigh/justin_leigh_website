@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Injured at Work? Workers' Comp in WA | Justin D. Leigh</title>
+    <meta name="description" content="Injured at work in Washington? What to do first, filing a workers' comp claim with L&amp;I, time-loss pay, appeals, and your rights if you are fired.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v2-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-6T-6DJVZ.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-DwNH9erH.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/injured-at-work-workers-comp-washington">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/injured-at-work-workers-comp-washington">
+  <meta property="og:title" content="Injured at Work? Workers' Comp in WA | Justin D. Leigh">
+  <meta property="og:description" content="Injured at work in Washington? What to do first, filing a workers' comp claim with L&amp;amp;I, time-loss pay, appeals, and your rights if you are fired.">
+  <meta name="twitter:title" content="Injured at Work? Workers' Comp in WA | Justin D. Leigh">
+  <meta name="twitter:description" content="Injured at work in Washington? What to do first, filing a workers' comp claim with L&amp;amp;I, time-loss pay, appeals, and your rights if you are fired.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Injured at Work in Washington: What to Do First and What Workers' Comp Pays","description":"Injured at work in Washington? What to do first, filing a workers' comp claim with L&I, time-loss pay, appeals, and your rights if you are fired.","url":"https://www.justindleigh.com/blog/injured-at-work-workers-comp-washington","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/injured-at-work-workers-comp-washington"},"datePublished":"2026-10-04","dateModified":"2026-12-01","wordCount":2099,"inLanguage":"en-US","articleSection":"Personal Injury","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-8 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm group-hover:bg-gold/10 transition-colors">JL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/book" data-discover="true">Book a Call</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Injured at Work in Washington: What to Do First and What Workers' Comp Pays</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>9 min read</span><span class="text-white/20">·</span><time datetime="2026-12-01">December 1, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">You twisted your back lifting a pallet at a warehouse in Spokane Valley, finished the shift, and woke up the next morning unable to bend. Your supervisor told you to take a few days, use your sick leave, and see how you feel. A week later you are still at home, the doctor wants an MRI, and nobody has said a word about a claim. Your coworkers disagree about whether you can sue the company or will be fired for filing. When you are injured at work in Washington, nearly everything runs through a workers' comp claim with the Department of Labor and Industries, a claim the statute requires you to file.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Injured at work: what to do first</h2><p class="text-white/75 text-base leading-relaxed mb-5">Tell your employer, and tell your doctor the injury happened at work. RCW 51.28.010(1) makes it the worker's duty, or the duty of someone on the worker's behalf, to report an accident "forthwith" to the employer, superintendent, or supervisor in charge of the work. The same subsection requires the employer to report the accident and injury to the department once the worker has been treated by a listed health care provider, been hospitalized, been disabled from work, or died as the apparent result.</p><p class="text-white/75 text-base leading-relaxed mb-5">Next, get treatment from a provider you choose. Under RCW 51.36.010(2)(a), a worker entitled to compensation receives proper and necessary medical and surgical services from a provider of the worker's own choice, if conveniently located and subject to the network limit below, along with proper and necessary hospital care during the disability. RCW 51.28.020(1)(b) requires the attending provider to tell you your rights under the industrial insurance title and to help you with the application without charge to you.</p><p class="text-white/75 text-base leading-relaxed mb-5">Write down what happened while you still remember it clearly: the date and time, what you were doing, who saw it, and who you told. If the claim is disputed months later, those details matter.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How do I file a workers' comp claim, and how long do I have?</h2><p class="text-white/75 text-base leading-relaxed mb-5">You file the application yourself. RCW 51.28.020(1)(a) provides that a worker entitled to compensation files the application with the department, or with a self-insured employer, together with the certificate of the provider who attended the worker. The attending provider helps with the form, but the obligation to file stays with the worker.</p><p class="text-white/75 text-base leading-relaxed mb-5">The deadline for an injury is one year. RCW 51.28.050 provides that no application is valid, and no claim under it enforceable, unless filed within one year after the day the injury occurred. A supervisor's advice to wait and see does not, by itself, pause that clock.</p><p class="text-white/75 text-base leading-relaxed mb-5">An occupational disease runs on a different clock. RCW 51.08.140 defines an occupational disease as one that "arises naturally and proximately out of employment." Under RCW 51.28.055(1), the claim must be filed within two years after a physician or licensed nurse practitioner gives the worker written notice of the disease and that a claim for disability benefits may be filed. Hearing loss from workplace noise has its own two-year rule in RCW 51.28.055(2), measured from the last injurious exposure.</p><p class="text-white/75 text-base leading-relaxed mb-5">An employer may not talk you out of filing. RCW 51.28.010(3) bars claim suppression, which subsection (4) defines as intentionally inducing employees not to report injuries, inducing them to treat work injuries as off-the-job injuries, or acting otherwise to suppress legitimate claims. An employer who deliberately steers a work injury onto your personal health insurance is doing what the second item describes. If the director finds that claim suppression kept you from filing, RCW 51.28.025(5) lets the director waive the one-year limit, but only if the complaint came within two years of the accident or exposure and the claim is filed within ninety days of that finding.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Injured at work: do I get paid while I am off?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Yes, if the claim is allowed and the injury temporarily keeps you from working. Workers' comp pays wage replacement commonly called time-loss. RCW 51.32.090(1) applies the schedule in RCW 51.32.060 for as long as a temporary total disability continues. That schedule pays a percentage of the worker's wages, from 60 to 75 percent depending on marital status and the number of children, within the monthly maximum and minimum in RCW 51.32.090(9).</p><p class="text-white/75 text-base leading-relaxed mb-5">Time-loss starts after a short waiting period. Under RCW 51.32.090(7), no compensation is paid for the day of injury or the three days after it unless the disability continues for seven consecutive calendar days from the date of injury. Trying to go back to work during that first week does not break the seven days if the disability continues past them.</p><p class="text-white/75 text-base leading-relaxed mb-5">If your employer keeps paying your regular wages, RCW 51.32.090(8) suspends time-loss for that period. The same subsection provides that holiday pay, vacation pay, sick leave and similar benefits are not wage payments by the employer for this purpose. Using your sick leave does not stand in for a claim.</p><p class="text-white/75 text-base leading-relaxed mb-5">If you can do some work but earn less, RCW 51.32.090(3) provides partial payments for lost earning power, but only when the loss exceeds five percent. And if your employer asks your provider to approve you for light duty, RCW 51.32.090(4)(b) requires the employer to describe the job to your attending provider in writing, with a copy to you. Time-loss continues until the provider releases you for that work and you start the job. Time-loss resumes if the light-duty work ends before you can return to your usual job or do other work the employer offers.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What medical care does workers' comp cover?</h2><p class="text-white/75 text-base leading-relaxed mb-5">When the department receives notice of an accident, RCW 51.28.010(2) requires it to send you a plain-language notice of your rights that states your right to a provider of your choice and lists the types of providers who may treat you.</p><p class="text-white/75 text-base leading-relaxed mb-5">That choice narrows once the department's provider network reaches your area. RCW 51.36.010(1)(a) directs the department to build the network. Under RCW 51.36.010(2)(b), once the network is established in your area, care from a provider outside the network is covered only for an initial office or emergency room visit, with an exception in RCW 51.36.160. Ask whether a provider is in the L&amp;I network before your second appointment there.</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=injured-at-work-workers-comp-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">My employer is self-insured. Is the claim different?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Some of the mechanics are. RCW 51.14.010 requires every employer under the title to secure workers' comp either by insuring with the state fund or by qualifying as a self-insurer. A self-insured employer carries its own claims instead of the state fund.</p><p class="text-white/75 text-base leading-relaxed mb-5">With a self-insured employer, RCW 51.28.020(1)(a) has you file the application with the employer, and RCW 51.28.020(2)(b) requires the employer to send a copy to the department. Under RCW 51.52.050(1)(b), a self-insured employer may itself serve a department order closing your claim by a secure, verifiable delivery that includes the department's notice of protest and appeal rights. That service counts as communication of the order for the purpose of an appeal. The appeal clock can start with a letter from your employer.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Injured at work and fired: what are my rights?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Washington prohibits retaliation for filing. RCW 51.48.025(1) provides that no employer may discharge or in any manner discriminate against an employee because the employee filed a claim, told the employer of an intent to file one, or exercised any right under the industrial insurance title.</p><p class="text-white/75 text-base leading-relaxed mb-5">The statute also states its limit. The same subsection says nothing in the section prevents an employer from acting against a worker for other reasons, including the worker's failure to observe the employer's health or safety standards or the frequency or nature of the worker's job-related accidents. Whether the claim or one of those reasons drove a firing is a question of fact. The timeline and the employer's own records bear on that question.</p><p class="text-white/75 text-base leading-relaxed mb-5">The deadline is short. Under RCW 51.48.025(2), a worker who believes he or she was fired or discriminated against for a claim may file a complaint with the director of L&amp;I within ninety days of the violation. The director investigates and must notify the worker of the determination within ninety days of receiving the complaint. If the director finds a violation, the director brings the action in superior court. If the director finds none, RCW 51.48.025(3) allows the worker to sue on his or her own behalf. RCW 51.48.025(4) gives the court power to order all appropriate relief, including rehiring or reinstatement with back pay.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Got hurt at work: can I sue my employer?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Usually not for the injury itself. RCW 51.04.010 provides relief for injured workers "regardless of questions of fault and to the exclusion of every other remedy," and it abolishes civil actions for those injuries except as the title provides. You get benefits without proving anyone was careless. The price is the negligence suit against your employer.</p><p class="text-white/75 text-base leading-relaxed mb-5">One narrow exception allows a suit against the employer. RCW 51.24.020 allows a suit when the injury results "from the deliberate intention of his or her employer to produce such injury," for damages beyond the benefits paid or payable. The statute speaks of an intention to produce the injury, which is more than an unsafe workplace.</p><p class="text-white/75 text-base leading-relaxed mb-5">The larger exception is a claim against someone other than your employer, such as another driver, another contractor on the site, or the maker of a defective machine. That third party claim, and how L&amp;I is repaid out of it, is the subject of the companion article on workers' compensation third party claims. A retaliation claim under RCW 51.48.025 is also a suit against the employer, but it is about the firing, not the injury.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">L&amp;I denied my workers' comp claim. What now?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The answer is a protest or an appeal, filed on time. RCW 51.52.050(2)(a) allows anyone aggrieved by a department decision to request reconsideration, commonly called a protest, or to appeal to the Board of Industrial Insurance Appeals. Under RCW 51.52.050(1)(d), a final order states on its face that it becomes final within 60 days after it is communicated by mail or other nonelectronic means, or 65 days if it is communicated electronically, unless a written request for reconsideration or an appeal is filed. RCW 51.52.060(1)(a) sets sixty days from communication of the order for a notice of appeal to the Board.</p><p class="text-white/75 text-base leading-relaxed mb-5">Read every order the day it arrives. The 60-day rule reaches any final order, decision, or award, which can include an order setting your wage rate, ending time-loss, or closing the claim. Superior court comes later and only after the Board, as the companion article on third party claims explains.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">The worker waits for the employer to file, or puts the visit on personal health insurance, and the one-year limit in RCW 51.28.050 passes.</p><p class="text-white/75 text-base leading-relaxed mb-5">An occupational disease is treated as ordinary wear and tear until the two years after the doctor's written notice have run.</p><p class="text-white/75 text-base leading-relaxed mb-5">Sick leave and vacation get spent in place of a claim, though RCW 51.32.090(8) does not count them as wages that suspend time-loss.</p><p class="text-white/75 text-base leading-relaxed mb-5">Light duty is accepted, or refused, without the written job description and release that RCW 51.32.090(4)(b) requires.</p><p class="text-white/75 text-base leading-relaxed mb-5">A firing after a claim is treated as the end of the matter, and the ninety days for a complaint under RCW 51.48.025(2) run out.</p><p class="text-white/75 text-base leading-relaxed mb-5">A closure order sent by a self-insured employer goes in a drawer, and the sixty days to protest or appeal pass.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">Most of the work is timing and paper. Getting the application filed within the year, or the occupational disease claim within two years of the doctor's notice. Reading each order as it arrives and filing the protest or appeal before it becomes final. Putting a firing next to the claim timeline and filing the retaliation complaint within ninety days. And asking early whether anyone outside your employer caused the injury, because that claim has its own deadline and its own lien.</p><p class="text-white/75 text-base leading-relaxed mb-5">I handle workplace injury claims from my office in downtown Spokane, and I represent clients throughout Washington. I am admitted in Washington, WSBA #55307, and Oregon, OSB #242384.</p><p class="text-white/75 text-base leading-relaxed mb-5">If you were hurt at work, I offer a free consultation by appointment at my Spokane office, 601 W. 1st Ave., Suite 1400. Bring your L&amp;I claim number, every order and letter the department or your employer has sent you, and any written notice of discipline or termination.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/workers-compensation-third-party-claim-washington" data-discover="true">Hurt at Work in Washington: Why You Usually Cannot Sue Your Employer, and the Third Party Claim You Can Bring</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/personal-injury-claims-washington" data-discover="true">Personal Injury Claims in Spokane: The Deadline, Your Own Insurance, and How Fault Gets Split</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/product-liability-washington" data-discover="true">Product Liability in Washington: Suing the Manufacturer, When the Store Is Liable, and the Twelve-Year Presumption</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/do-i-need-a-lawyer-car-accident-washington" data-discover="true">Do I Need a Lawyer After a Car Accident in Washington? An Honest Answer</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/how-long-injury-settlement-takes-washington" data-discover="true">How Long Does a Car Accident Settlement Take in Washington? Treatment, Deadlines, and Who Gets Paid Back</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/insurance-low-settlement-offer-washington" data-discover="true">Insurance Company Offered a Low Settlement? What to Do in Washington</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=injured-at-work-workers-comp-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-7 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs">JL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>
