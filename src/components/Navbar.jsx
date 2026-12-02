@@ -85,8 +85,8 @@ export default function Navbar() {
       <div className="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 sm:gap-3 group flex-shrink-0">
-          <div className="w-8 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm group-hover:bg-gold/10 transition-colors">
-            JL
+          <div className="w-11 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm tracking-wide group-hover:bg-gold/10 transition-colors">
+            JDL
           </div>
           <span className="font-medium tracking-tight text-white text-sm hidden sm:block">
             Justin D. Leigh

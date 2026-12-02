@@ -8,8 +8,8 @@ export default function Footer() {
           {/* Firm Info */}
           <div>
             <div className="flex items-center gap-3 mb-3">
-              <div className="w-7 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs">
-                JL
+              <div className="w-10 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs tracking-wide">
+                JDL
               </div>
               <span className="text-sm text-white/40">
                 Law Office of Justin D. Leigh
