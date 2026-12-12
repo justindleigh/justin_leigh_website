@@ -209,7 +209,42 @@ function sitemap(routes) {
          `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
 
+/** llms.txt (llmstxt.org): a plain markdown index of the site for AI search
+ *  tools. Built from each page's own rendered <title> and meta description, so
+ *  it says nothing the published pages do not already say and cannot go stale.
+ *  Added 2026-12-11 at Justin's go (maintenance TG 6289). */
+function llmsTxt(meta, posts) {
+  const unesc = (s) => (s || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
+  const line = (r) => {
+    const m = meta[r] || {};
+    const t = r === "/" ? "Home" : unesc(m.title).replace(/\s*\|\s*(Justin D\. Leigh|Law Office of Justin D\. Leigh).*$/, "") || r;
+    const d = unesc(m.desc);
+    return `- [${t}](${ORIGIN}${r === "/" ? "/" : r})${d ? `: ${d}` : ""}`;
+  };
+  const home = meta["/"] || {};
+  const out = [
+    "# Law Office of Justin D. Leigh",
+    "",
+    `> ${unesc(home.desc)}`,
+    "",
+    "## Firm",
+    "",
+    ...["/", "/personal-injury", "/alcohol-beverage-law", "/contact", "/book", "/blog"]
+      .filter((r) => meta[r]).map(line),
+  ];
+  const groups = {};
+  for (const p of posts) (groups[p.practiceArea || "Articles"] ||= []).push(`/blog/${p.slug}`);
+  for (const [area, rs] of Object.entries(groups).sort(([a], [b]) => a.localeCompare(b))) {
+    out.push("", `## Articles: ${area}`, "", ...rs.filter((r) => meta[r]).map(line));
+  }
+  out.push("", "## Optional", "",
+    ...["/evergreen-legal-ai", "/privacy", "/terms", "/accessibility"].filter((r) => meta[r]).map(line));
+  return out.join("\n") + "\n";
+}
+
 const posts = JSON.parse(await readFile(path.join(HERE, "src/data/posts.json"), "utf8"));
+const meta = {};
 const routes = [...STATIC_ROUTES, ...posts.map((p) => `/blog/${p.slug}`)];
 const bySlug = Object.fromEntries(posts.map((p) => [p.slug, p]));
 
@@ -232,6 +267,10 @@ try {
     await page.waitForFunction("document.querySelector('#root').children.length > 0",
                                { timeout: 20000 });
     let html = "<!DOCTYPE html>\n" + await page.evaluate(() => document.documentElement.outerHTML);
+    meta[route] = {
+      title: attr(html, /<title>([^<]*)<\/title>/),
+      desc: attr(html, /<meta name="description" content="([^"]*)"/),
+    };
     html = addHeadTags(html, route);
     const post = bySlug[route.replace("/blog/", "")];
     if (route.startsWith("/blog/") && post) {
@@ -247,6 +286,8 @@ try {
 
   await writeFile(path.join(DIST, "sitemap.xml"), sitemap(routes), "utf8");
   console.log(`\n  sitemap.xml: ${routes.length} URLs`);
+  await writeFile(path.join(DIST, "llms.txt"), llmsTxt(meta, posts), "utf8");
+  console.log(`  llms.txt: ${Object.keys(meta).length} pages`);
 } finally {
   await browser.close();
   server.close();
