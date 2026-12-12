@@ -270,12 +270,15 @@ body.evergreen-page::-webkit-scrollbar-thumb {
   gap: 12px;
 }
 .evergreen .eg-watermark {
+  /* Justin, 2026-12-12: the bough should be large enough to run off the
+     hero's edges. The hero clips it (overflow: hidden), so it bleeds past
+     the top, bottom and right instead of sitting inside them. */
   position: absolute;
-  right: -60px;
+  right: -14%;
   top: 50%;
   transform: translateY(-50%);
-  width: min(520px, 55vw);
-  opacity: 0.08;
+  width: clamp(640px, 82vw, 1150px);
+  opacity: 0.09;
   pointer-events: none;
 }
 
@@ -505,7 +508,10 @@ body.evergreen-page::-webkit-scrollbar-thumb {
     width: 100%;
   }
   .evergreen .eg-watermark {
-    display: none;
+    right: -38%;
+    top: 58%;
+    width: 140vw;
+    opacity: 0.07;
   }
 }
 
