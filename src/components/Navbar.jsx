@@ -137,10 +137,10 @@ export default function Navbar() {
             (509) 426-4415
           </a>
           <Link
-            to="/book"
+            to="/contact"
             className="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap"
           >
-            Book a Call
+            Contact Us
           </Link>
           <ThemeToggle className="ml-3" />
         </div>
@@ -189,11 +189,11 @@ export default function Navbar() {
               (509) 426-4415
             </a>
             <Link
-              to="/book"
+              to="/contact"
               onClick={() => setMobileOpen(false)}
               className="mt-2 px-5 py-3 text-sm font-semibold text-navy bg-gold hover:bg-gold-light text-center transition-colors"
             >
-              Book a Call
+              Contact Us
             </Link>
           </div>
         </div>

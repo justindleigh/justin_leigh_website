@@ -11,7 +11,6 @@ import ArticlesTeaser from "./components/ArticlesTeaser";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ContactPage from "./pages/ContactPage";
-import BookPage from "./pages/BookPage";
 import AlcoholBeveragePage from "./pages/AlcoholBeveragePage";
 import PersonalInjuryPage from "./pages/PersonalInjuryPage";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -61,7 +60,8 @@ export default function App() {
         <Route element={<FirmLayout />}>
           <Route path="/" element={<HomePage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/book" element={<BookPage />} />
+          {/* Self-booking retired 2026-12-12: Justin sets appointments one by one. */}
+          <Route path="/book" element={<Navigate to="/contact" replace />} />
           <Route path="/alcohol-beverage-law" element={<AlcoholBeveragePage />} />
           <Route path="/personal-injury" element={<PersonalInjuryPage />} />
           <Route path="/blog" element={<BlogIndex />} />

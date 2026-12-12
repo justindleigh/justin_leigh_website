@@ -28,7 +28,7 @@ const ORIGIN = "https://www.justindleigh.com";
 const PORT = 4399;
 
 const STATIC_ROUTES = [
-  "/", "/contact", "/book", "/evergreen-legal-ai", "/alcohol-beverage-law",
+  "/", "/contact", "/evergreen-legal-ai", "/alcohol-beverage-law",
   "/personal-injury",
   "/blog", "/privacy", "/terms", "/accessibility",
 ];
@@ -230,7 +230,7 @@ function llmsTxt(meta, posts) {
     "",
     "## Firm",
     "",
-    ...["/", "/personal-injury", "/alcohol-beverage-law", "/contact", "/book", "/blog"]
+    ...["/", "/personal-injury", "/alcohol-beverage-law", "/contact", "/blog"]
       .filter((r) => meta[r]).map(line),
   ];
   const groups = {};
