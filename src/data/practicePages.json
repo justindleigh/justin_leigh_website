@@ -1,0 +1,318 @@
+{
+  "probate_litigation": {
+    "path": "/probate-estate-litigation",
+    "meta": {
+      "title": "Probate and TEDRA Lawyer in Spokane, WA | Justin D. Leigh",
+      "description": "Spokane probate and TEDRA lawyer: estate administration, will contests, trustee disputes and accountings across Washington. Free consultation."
+    },
+    "h1_plain": "Probate and Estate",
+    "h1_gold": "Litigation",
+    "intro": "I help families administer estates through probate, and I represent clients when a will, a trust or the person managing one is in dispute.",
+    "intro_small": "I represent clients in Spokane and across Eastern and Central Washington, including Spokane, Yakima, Benton, Franklin, Kittitas and Klickitat counties. I have practiced law since 2014 and am admitted in Washington and Oregon. I meet clients at my downtown Spokane office by appointment, and the first consultation is free.",
+    "cards": [
+      {
+        "title": "Probate Administration",
+        "href": "/blog/probate-in-washington",
+        "desc": "Opening the estate, getting the personal representative appointed, and carrying the administration through to closing.",
+        "icon": "doc"
+      },
+      {
+        "title": "Nonintervention Powers",
+        "href": "/blog/probate-in-washington",
+        "desc": "Petitioning for the powers that let a personal representative administer the estate without a court order at every step.",
+        "icon": "shield"
+      },
+      {
+        "title": "Creditor Claims",
+        "href": "/blog/probate-in-washington",
+        "desc": "Publishing notice to creditors, and presenting, paying or rejecting claims against an estate.",
+        "icon": "doc"
+      },
+      {
+        "title": "Small Estates",
+        "href": "/blog/probate-in-washington",
+        "desc": "Deciding whether an estate can pass by small estate affidavit instead of a full probate.",
+        "icon": "doc"
+      },
+      {
+        "title": "Property Left in an Estate",
+        "href": "/blog/probate-in-washington",
+        "desc": "Clearing title to a house that still stands in the name of someone who died, sometimes decades ago.",
+        "icon": "home"
+      },
+      {
+        "title": "Will Contests",
+        "href": "/blog/tedra-estate-disputes-washington",
+        "desc": "Challenges to a will for undue influence, lack of capacity, fraud or improper execution, on a four-month deadline.",
+        "icon": "scale"
+      },
+      {
+        "title": "Trustee and Executor Disputes",
+        "href": "/blog/tedra-estate-disputes-washington",
+        "desc": "Accountings, breach of fiduciary duty, and petitions to remove a trustee or personal representative.",
+        "icon": "scale"
+      },
+      {
+        "title": "TEDRA Mediation and Agreements",
+        "href": "/blog/tedra-estate-disputes-washington",
+        "desc": "Resolving trust and estate disputes through TEDRA mediation, arbitration or a binding written agreement.",
+        "icon": "scale"
+      }
+    ],
+    "steps": [
+      {
+        "title": "A free consultation",
+        "desc": "Tell me who died, what they owned and what has happened since. I will tell you which deadline governs and what I think the next step is."
+      },
+      {
+        "title": "The deadlines come first",
+        "desc": "A will contest has four months from the order admitting the will. Creditor claims and fiduciary claims run on their own clocks. I calendar every one before anything else."
+      },
+      {
+        "title": "Gathering the record",
+        "desc": "I collect the will, any trust instrument, account statements, deeds and the court file before advising on what to do."
+      },
+      {
+        "title": "Agreement or trial",
+        "desc": "TEDRA offers mediation and binding written agreements, and I use them where they can resolve a matter without the cost of trial. If a matter does not resolve, I take it through trial and appeal."
+      }
+    ],
+    "fees": "Probate and estate litigation are billed at $400 an hour or on a flat fee, depending on the work. The rate or flat fee, and how costs are handled, are set out in a written fee agreement.",
+    "faq": [
+      {
+        "q": "Is probate required in Washington?",
+        "a": "Not always. No Washington statute requires you to open a probate, and whether you need one depends on what the person owned and how it was titled. If everything passed by beneficiary designation, payable-on-death account, survivorship, community property agreement or a funded trust, there may be nothing to probate. Real property titled in the person's name alone almost always requires one, because no buyer or title company will accept a deed from someone with no authority to sign."
+      },
+      {
+        "q": "How long do I have to contest a will in Washington?",
+        "a": "Four months from the order admitting the will to probate, under RCW 11.24.010. If no contest is filed and served in time, the probate is binding and final. The clock starts when the will is admitted, not when you learn about it, and the personal representative must be personally served within ninety days of filing."
+      },
+      {
+        "q": "What is TEDRA?",
+        "a": "TEDRA is the Trust and Estate Dispute Resolution Act, chapter 11.96A RCW, Washington's unified framework for disputes over estates, trusts, powers of attorney and nonprobate assets. A TEDRA case starts by filing a petition under RCW 11.96A.100. The act has its own mediation and arbitration track, and RCW 11.96A.150 lets the court award attorney fees to any party as it finds equitable."
+      },
+      {
+        "q": "Who can contest a will in Washington?",
+        "a": "Any person with a direct, present financial interest in the estate that the will impairs. Intestate heirs qualify, and so do beneficiaries under an earlier will who receive less under the new one. A moral claim, however genuine, does not give a person standing."
+      },
+      {
+        "q": "What are the grounds to contest a will in Washington?",
+        "a": "Lack of testamentary capacity, undue influence, improper execution or fraud. Undue influence is the ground most often litigated. A confidential relationship, the beneficiary's active part in procuring the will and an unusually large share, along with other suspicious circumstances, can raise a presumption of undue influence that the beneficiary has to answer with evidence."
+      },
+      {
+        "q": "What can I do if the executor or trustee is not doing anything?",
+        "a": "You can petition for an accounting and, in serious cases, for removal. Any party may petition for an accounting under RCW 11.96A.080, and a trustee owes annual statements to permissible distributees under chapter 11.106 RCW. A court may remove a personal representative under RCW 11.28.250 for waste, mismanagement, fraud, incompetence, wrongful neglect or other necessary cause. RCW 11.68.070 supplies the route when the personal representative holds nonintervention powers."
+      },
+      {
+        "q": "Who is in charge of an estate when there is no will?",
+        "a": "The person the court appoints, and birth order has nothing to do with it. Under RCW 11.28.120 the priority runs to the surviving spouse or registered domestic partner, then the children, then the parents, then brothers and sisters, then grandchildren, then nephews and nieces. When there is a will, the person named in it has first claim to serve."
+      },
+      {
+        "q": "How long do creditors have to make a claim against an estate in Washington?",
+        "a": "Four months after notice to creditors is first published, for a creditor the personal representative could not reasonably identify, under RCW 11.40.051. A reasonably ascertainable creditor who received actual notice has the later of thirty days from that notice or four months from publication. A reasonably ascertainable creditor who never received actual notice has twenty-four months from the date of death. If no notice is published at all, claims are barred twenty-four months after the date of death."
+      }
+    ],
+    "cta_h2_plain": "Questions About an",
+    "cta_h2_gold": "Estate?",
+    "cta_text": "Will contests and creditor claims run on short deadlines. Call or send a message and I will get back to you.",
+    "service_name": "Probate and Estate Litigation",
+    "cards_h2_plain": "Probate and",
+    "cards_h2_gold": "TEDRA"
+  },
+  "real_estate": {
+    "path": "/real-estate-law",
+    "meta": {
+      "title": "Real Estate Lawyer in Spokane, WA | Justin D. Leigh",
+      "description": "Spokane real estate lawyer: quiet title, boundary and easement disputes, purchase and sale, seller financing and land use appeals. Free consultation."
+    },
+    "h1_plain": "Real Estate",
+    "h1_gold": "Law",
+    "intro": "I represent buyers, sellers, owners and neighbors in Spokane and across Washington, on transactions and in court when a deal or a boundary goes wrong.",
+    "intro_small": "I represent clients in Spokane and across Eastern and Central Washington, including Spokane, Yakima, Benton, Franklin, Kittitas and Klickitat counties. I have practiced law since 2014 and am admitted in Washington and Oregon. I meet clients at my downtown Spokane office by appointment, and the first consultation is free.",
+    "cards": [
+      {
+        "title": "Purchase and Sale",
+        "href": "/blog/buying-selling-property-washington",
+        "desc": "Reviewing the purchase and sale agreement, its contingencies and its earnest money terms before a deadline passes.",
+        "icon": "key"
+      },
+      {
+        "title": "Title Reports and Title Claims",
+        "href": "/blog/reading-a-title-report-washington",
+        "desc": "Reading the exceptions in a title commitment against what you plan to do with the land, and pursuing title claims afterward.",
+        "icon": "doc"
+      },
+      {
+        "title": "Quiet Title",
+        "href": "/blog/adverse-possession-washington",
+        "desc": "Actions that ask a court to declare who owns land or remove a cloud on title, so the result shows up in the record.",
+        "icon": "scale"
+      },
+      {
+        "title": "Adverse Possession",
+        "href": "/blog/adverse-possession-washington",
+        "desc": "Claims to land based on ten years of possession, brought or defended.",
+        "icon": "map"
+      },
+      {
+        "title": "Easements and Boundaries",
+        "href": "/blog/easements-boundary-disputes-washington",
+        "desc": "Access roads, the scope of an easement, survey disagreements, and fences or buildings over the line.",
+        "icon": "map"
+      },
+      {
+        "title": "Seller Financing and Foreclosure",
+        "href": "/blog/seller-financing-owner-carry-washington",
+        "desc": "Owner-carry deals on a real estate contract or a note and deed of trust, including forfeiture and foreclosure when the payments stop.",
+        "icon": "home"
+      },
+      {
+        "title": "Land Use Appeals",
+        "href": "/blog/washington-land-use-permitting-appeals",
+        "desc": "Permit decisions, hearing examiner appeals, and Land Use Petition Act appeals to superior court, which run on a twenty-one-day clock.",
+        "icon": "map"
+      },
+      {
+        "title": "Spite Structures",
+        "href": "/blog/spite-structure-claims-washington",
+        "desc": "Fences, walls and other structures put up to annoy a neighbor, which a Washington court can order removed.",
+        "icon": "home"
+      },
+      {
+        "title": "Partition",
+        "href": null,
+        "desc": "Disputes between co-owners of land who cannot agree on what to do with it.",
+        "icon": "scale"
+      }
+    ],
+    "steps": [
+      {
+        "title": "A free consultation",
+        "desc": "Bring the deed, the contract, the title commitment or the notice you received. I will tell you what I think the problem is and what it will take to address."
+      },
+      {
+        "title": "Reading the documents",
+        "desc": "I read the recorded documents and the chain of title, not just the current deed. An easement's scope is usually fixed by owners two or three deeds back."
+      },
+      {
+        "title": "The deadlines come first",
+        "desc": "A Land Use Petition Act appeal has twenty-one days, and a local administrative appeal runs on whatever the local code sets. A title objection window under a purchase agreement can be only a few days. I calendar every one before anything else."
+      },
+      {
+        "title": "Agreement or court",
+        "desc": "Some disputes end with a recorded agreement or a deed. Others need a judgment, and I take those through trial and appeal."
+      }
+    ],
+    "fees": "Real estate matters are billed at $400 an hour or on a flat fee, depending on the work. The rate or flat fee, and how costs are handled, are set out in a written fee agreement.",
+    "faq": [
+      {
+        "q": "How do I prove adverse possession in Washington?",
+        "a": "You must show possession that was exclusive, actual and uninterrupted, open and notorious, and hostile under a claim of right, for ten years under RCW 4.16.020. Every element has to exist at the same time for the full ten years, and the person claiming the land carries the burden on each one. Permission from the owner defeats the claim, and that includes a friendly understanding with a prior neighbor."
+      },
+      {
+        "q": "What is a quiet title action?",
+        "a": "A lawsuit asking a court to quiet title to real property or remove a cloud on it, under RCW 7.28.010. It is how an adverse possession claim or a boundary dispute becomes marketable, because the next title company examines the record, not the fence. A recorded boundary line agreement or a deed from the neighbor can sometimes do the same job."
+      },
+      {
+        "q": "Who has to maintain a shared road or driveway easement in Washington?",
+        "a": "The easement holder, unless a written agreement says otherwise. The owner whose land the road crosses ordinarily owes nothing toward grading, graveling, plowing or repair. Parcels that share a road should have a recorded maintenance agreement that allocates the cost."
+      },
+      {
+        "q": "What can I do if my neighbor's fence or garage is over the property line?",
+        "a": "A court ordinarily orders an encroaching structure removed. It may award damages instead only in narrow circumstances, when all of these are shown: the encroacher acted innocently, the damage to the owner is slight and removal would do little good, there is ample room left for a suitable structure, the structure is impractical to move, and the hardship of removal is enormously disproportionate. A written notice to the neighbor before the structure goes up matters, because a neighbor who keeps building after notice gives up that defense."
+      },
+      {
+        "q": "Does a survey settle a boundary dispute?",
+        "a": "No. A survey is a licensed surveyor's opinion of where the written legal description falls on the ground, and it does not move a line. If the neighbor's surveyor disagrees, the line is settled only when the owners agree in writing or a court decides it."
+      },
+      {
+        "q": "How long do I have to appeal a land use decision in Washington?",
+        "a": "Twenty-one days from issuance of the decision, under RCW 36.70C.040(3). The petition must be both filed in superior court and served on the parties the statute lists within that time. A written decision is issued three days after it is mailed, or if it is not mailed, on the date the jurisdiction gives notice that it is publicly available. Where the local code provides an administrative appeal, that appeal must be used first."
+      },
+      {
+        "q": "What happens to my earnest money if a Washington real estate deal falls apart?",
+        "a": "If the buyer fails to close without legal excuse, and forfeiting the earnest money is the seller's sole remedy, the seller may keep a deposit of up to five percent of the price without proving any loss, under RCW 64.04.005. Above five percent, that statutory rule does not apply and the clause is enforced under the common law. Whether a buyer forfeits at all often turns on how the contingencies are written."
+      },
+      {
+        "q": "I sold on seller financing and the buyer stopped paying. What can I do?",
+        "a": "It depends on whether you signed a real estate contract or took a note and deed of trust. On a real estate contract that contains a forfeiture clause and was recorded, you can forfeit the buyer's interest under chapter 61.30 RCW after a cure period of at least ninety days, but you give up any claim for the rest of the price. On a note and deed of trust the remedy is foreclosure, and after a nonjudicial trustee's sale on a noncommercial loan, RCW 61.24.100 bars a deficiency judgment."
+      },
+      {
+        "q": "Is the Form 17 seller disclosure a warranty?",
+        "a": "No. Form 17 discloses what the seller actually knows, and under RCW 64.06.050(1) a seller is not liable for an error the seller had no actual knowledge of. Unless the parties agreed otherwise, the buyer has three business days after delivery to approve the statement or rescind the agreement."
+      }
+    ],
+    "cta_h2_plain": "Questions About Your",
+    "cta_h2_gold": "Property?",
+    "cta_text": "Title objection windows and land use appeal periods are short. Call or send a message and I will get back to you.",
+    "service_name": "Real Estate Law",
+    "cards_h2_plain": "Property and",
+    "cards_h2_gold": "Land Disputes"
+  },
+  "personal_injury": {
+    "faq": [
+      {
+        "q": "Do you offer a free consultation for a Spokane injury claim?",
+        "a": "Yes. The first consultation is free and runs about 30 to 45 minutes, by appointment at my office at 601 W. 1st Ave., Suite 1400 in downtown Spokane. Bring the police report or incident number, the declarations page for your own auto policy, and anything the other driver's insurer has sent you."
+      },
+      {
+        "q": "How does a contingency fee work for a personal injury case?",
+        "a": "My fee is a percentage of what you recover, and there is no attorney fee if there is no recovery. Washington's RPC 1.5(c) requires the agreement to be in writing and signed by you. It must state the percentage that applies at settlement, trial or appeal, which expenses come out of the recovery, and whether they come out before or after the fee is calculated. It must also tell you which expenses you owe even if the case does not succeed."
+      },
+      {
+        "q": "How long do I have to file a personal injury lawsuit in Washington?",
+        "a": "Three years in the ordinary case, counted from the injury, under RCW 4.16.080(2). Some claims run on different rules. A civil assault claim carries two years under RCW 4.16.100(1), a medical malpractice claim runs under RCW 4.16.350, and a claim against a government entity needs a tort claim presented first. Evidence disappears long before the deadline does, so the earlier you start, the better."
+      },
+      {
+        "q": "Can I sue the City of Spokane, Spokane County or the State of Washington for an injury?",
+        "a": "Yes, but you have to present a tort claim first and then wait sixty days before filing suit. A claim against a city, county, school district or other local entity goes to the agent the entity has recorded with the county auditor, under RCW 4.96.020. Claims against the state go to the Office of Risk Management under RCW 4.92.100, with the same sixty-day wait under RCW 4.92.110. The claim must be presented within the limitation period that applies to the claim, which is three years for most injury claims, and a lawsuit filed before the sixty days end risks dismissal."
+      },
+      {
+        "q": "Who can bring a wrongful death claim in Washington?",
+        "a": "The personal representative of the estate brings the claim, not the family members directly. Under RCW 4.20.020 the claim is for the benefit of the spouse or state registered domestic partner and the children, including stepchildren, and if there are none, for the parents or siblings. The 2019 amendments widened who can recover and apply to all claims not already time barred. Someone has to be appointed personal representative before anything can be filed, so opening the estate comes first."
+      },
+      {
+        "q": "Can I sue my doctor or a hospital for medical malpractice in Washington?",
+        "a": "Yes, under chapter 7.70 RCW, which governs every claim for an injury caused by health care, hospital negligence included. The usual claim requires proof that the provider fell below the care expected of a reasonably prudent provider in the same field, and that the failure caused the injury, under RCW 7.70.040(1). The deadline under RCW 4.16.350 is three years from the act or omission or one year from discovery, whichever is later, with an eight-year outer limit. These cases start with a review of the complete medical record by a qualified provider in the same field."
+      },
+      {
+        "q": "What should I do after a car accident in Spokane?",
+        "a": "Get medical care and keep the evidence. Photograph both vehicles before repairs, get the report or incident number, see a doctor promptly, and follow through on the treatment you are given. Open a PIP claim on your own policy if you carry PIP, and hold off on a recorded statement to the other driver's insurer until you know what is wrong. Washington counts an unreasonable failure to mitigate damages as fault under RCW 4.22.015, so a gap in treatment can cost you."
+      },
+      {
+        "q": "The insurance company offered me a low settlement. What should I do?",
+        "a": "Do not sign the release until you know what the injury is, because a signed release is final and gives up the claim for what the injury turns out to be. Under WAC 284-30-330(13) the insurer must give a reasonable explanation of the basis for its offer, so ask for one in writing. If your own insurer unreasonably denies a claim for coverage or benefits, the Insurance Fair Conduct Act, RCW 48.30.015, allows a lawsuit after twenty days' written notice to the insurer and the Insurance Commissioner. A low offer qualifies only if it amounts to an unreasonable denial, and the Act does not reach the other driver's insurer."
+      },
+      {
+        "q": "How long does a car accident settlement take in Washington?",
+        "a": "No statute sets a timetable. A claim against the other driver ordinarily settles once, for a single payment in exchange for a release of the whole claim, so it cannot be priced until the doctors can say what the injury is and whether treatment is finished. Disputed fault, an underinsured motorist claim, and repayment claims from PIP, a health plan, Medicaid or L&I can add time. A claim that has not settled within the three years under RCW 4.16.080(2) ordinarily has to be commenced in court or it is lost."
+      }
+    ],
+    "new_cards": [
+      {
+        "title": "Claims Against Government",
+        "href": "/blog/tort-claim-against-government-washington",
+        "desc": "Injuries caused by a city, county, school district, transit authority or state agency, where a tort claim has to be presented before any lawsuit."
+      },
+      {
+        "title": "Police Misconduct",
+        "href": "/blog/civil-rights-section-1983-washington",
+        "desc": "Excessive force and other civil rights violations by officers, which can carry a federal claim and a state injury claim on separate tracks."
+      },
+      {
+        "title": "Sexual Assault and Abuse",
+        "href": null,
+        "desc": "Civil claims against the person responsible and, where they failed to protect you, the school, church, employer or agency that should have."
+      },
+      {
+        "title": "Low Offers and Denied Claims",
+        "href": "/blog/insurance-low-settlement-offer-washington",
+        "desc": "When the other driver's insurer or your own offers too little, stalls, or denies the claim."
+      }
+    ],
+    "meta": {
+      "title": "Personal Injury Lawyer in Spokane, WA | Justin D. Leigh",
+      "description": "Spokane personal injury lawyer: car and truck crashes, wrongful death, medical malpractice and claims against government. Contingent fee. Free consultation."
+    }
+  }
+}

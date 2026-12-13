@@ -23,7 +23,17 @@ const META = {
   "/personal-injury": {
     title: "Personal Injury Lawyer in Spokane, WA | Justin D. Leigh",
     description:
-      "Spokane personal injury attorney serving Eastern and Central Washington: car, truck, motorcycle, bicycle and pedestrian crashes, dog bites, falls and wrongful death. Free consultation.",
+      "Spokane personal injury lawyer: car and truck crashes, wrongful death, medical malpractice and claims against government. Contingent fee. Free consultation.",
+  },
+  "/probate-estate-litigation": {
+    title: "Probate and TEDRA Lawyer in Spokane, WA | Justin D. Leigh",
+    description:
+      "Spokane probate and TEDRA lawyer: estate administration, will contests, trustee disputes and accountings across Washington. Free consultation.",
+  },
+  "/real-estate-law": {
+    title: "Real Estate Lawyer in Spokane, WA | Justin D. Leigh",
+    description:
+      "Spokane real estate lawyer: quiet title, boundary and easement disputes, purchase and sale, seller financing and land use appeals. Free consultation.",
   },
   "/alcohol-beverage-law": {
     title: "Alcohol Beverage Law | Washington Liquor Licensing | Justin D. Leigh",

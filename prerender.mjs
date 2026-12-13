@@ -29,7 +29,7 @@ const PORT = 4399;
 
 const STATIC_ROUTES = [
   "/", "/contact", "/evergreen-legal-ai", "/alcohol-beverage-law",
-  "/personal-injury",
+  "/personal-injury", "/probate-estate-litigation", "/real-estate-law",
   "/blog", "/privacy", "/terms", "/accessibility",
 ];
 
@@ -230,7 +230,7 @@ function llmsTxt(meta, posts) {
     "",
     "## Firm",
     "",
-    ...["/", "/personal-injury", "/alcohol-beverage-law", "/contact", "/blog"]
+    ...["/", "/personal-injury", "/probate-estate-litigation", "/real-estate-law", "/alcohol-beverage-law", "/contact", "/blog"]
       .filter((r) => meta[r]).map(line),
   ];
   const groups = {};

@@ -55,13 +55,16 @@ const areas = [
   },
   {
     title: "Personal Injury",
-    desc: "Contingency-based representation for negligence claims - you don't pay unless I win.",
+    desc: "Contingency-fee representation for negligence claims. No attorney fee unless there is a recovery.",
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6"><path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg>,
     bullets: [
       "Auto Accidents",
       "Slip and Fall",
       "Premises Liability",
       "Wrongful Death",
+      "Medical Malpractice",
+      "Claims Against Government",
+      "Sexual Assault & Abuse Claims",
       "Insurance Claims & Disputes",
     ],
   },

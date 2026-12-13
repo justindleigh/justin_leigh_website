@@ -31,6 +31,8 @@ export default function Footer() {
               <a href="/#about" className="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a>
               <Link to="/contact" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Contact</Link>
               <Link to="/personal-injury" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Personal Injury</Link>
+              <Link to="/probate-estate-litigation" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Probate &amp; Estate Litigation</Link>
+              <Link to="/real-estate-law" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Real Estate</Link>
               <Link to="/alcohol-beverage-law" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Beverage Law</Link>
               <Link to="/blog" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Articles</Link>
               <Link to="/evergreen-legal-ai" className="text-xs text-white/30 hover:text-gold/70 transition-colors">Evergreen Legal AI</Link>

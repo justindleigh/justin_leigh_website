@@ -13,6 +13,7 @@ import Footer from "./components/Footer";
 import ContactPage from "./pages/ContactPage";
 import AlcoholBeveragePage from "./pages/AlcoholBeveragePage";
 import PersonalInjuryPage from "./pages/PersonalInjuryPage";
+import PracticePage from "./pages/PracticePage";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 import Accessibility from "./pages/Accessibility";
@@ -64,6 +65,8 @@ export default function App() {
           <Route path="/book" element={<Navigate to="/contact" replace />} />
           <Route path="/alcohol-beverage-law" element={<AlcoholBeveragePage />} />
           <Route path="/personal-injury" element={<PersonalInjuryPage />} />
+          <Route path="/probate-estate-litigation" element={<PracticePage pageKey="probate_litigation" />} />
+          <Route path="/real-estate-law" element={<PracticePage pageKey="real_estate" />} />
           <Route path="/blog" element={<BlogIndex />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/privacy" element={<PrivacyPolicy />} />
