@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Bad Road Caused My Crash in Spokane | Justin D. Leigh</title>
+    <meta name="description" content="Crash caused by a pothole, dark signal or bad lane striping in Spokane? Who maintains I-90, Division and county roads, the tort claim you file first, and public records.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v3-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v3-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a",
+        "https://www.avvo.com/attorneys/99201-wa-justin-leigh-4695980.html"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a",
+        "https://www.avvo.com/attorneys/99201-wa-justin-leigh-4695980.html"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-DYa2_xQ3.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-CaMrQv2S.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/dangerous-road-crash-claim-spokane">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/dangerous-road-crash-claim-spokane">
+  <meta property="og:title" content="Bad Road Caused My Crash in Spokane | Justin D. Leigh">
+  <meta property="og:description" content="Crash caused by a pothole, dark signal or bad lane striping in Spokane? Who maintains I-90, Division and county roads, the tort claim you file first, and public records.">
+  <meta name="twitter:title" content="Bad Road Caused My Crash in Spokane | Justin D. Leigh">
+  <meta name="twitter:description" content="Crash caused by a pothole, dark signal or bad lane striping in Spokane? Who maintains I-90, Division and county roads, the tort claim you file first, and public records.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Crash Caused by a Dangerous Road in Spokane? Claims Against the City, County or WSDOT","description":"Crash caused by a pothole, dark signal or bad lane striping in Spokane? Who maintains I-90, Division and county roads, the tort claim you file first, and public records.","url":"https://www.justindleigh.com/blog/dangerous-road-crash-claim-spokane","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/dangerous-road-crash-claim-spokane"},"datePublished":"2026-10-04","dateModified":"2026-12-13","wordCount":1592,"inLanguage":"en-US","articleSection":"Personal Injury","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-11 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm tracking-wide group-hover:bg-gold/10 transition-colors">JDL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/contact" data-discover="true">Contact Us</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Crash Caused by a Dangerous Road in Spokane? Claims Against the City, County or WSDOT</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>7 min read</span><span class="text-white/20">·</span><time datetime="2026-12-12">December 12, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">Your motorcycle went down on I-90 where a lane shifted through a construction zone and the old striping still pointed the other way. Or your car hit a pothole on an arterial that neighbors had been reporting for months. Or a signal on Division was dark after a windstorm, and nothing told drivers to stop. When the road had a hand in the crash, the claim may lie against a government. Washington then asks two questions before anything else: which government is responsible for that stretch of road, and whether the claim was presented to it correctly before suit.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Can I sue the city, county or state over a dangerous road in Washington?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Yes, in the right case. RCW 4.96.010(1) makes local governmental entities liable for damages arising out of their tortious conduct, or that of their officers, employees and volunteers while performing or in good faith purporting to perform their official duties, "to the same extent as if they were a private person or corporation." RCW 4.92.090 says the same of the State of Washington.</p><p class="text-white/75 text-base leading-relaxed mb-5">Liability still has to be proved. The evidence in these claims tends to center on what the road condition was, how long it had been there, what the responsible entity knew, and how the condition contributed to the crash. Government entities also raise defenses tied to their public role, and those defenses should be assessed before the claim is presented.</p><p class="text-white/75 text-base leading-relaxed mb-5">A road claim often sits alongside a claim against a driver. RCW 4.22.070(1) has the trier of fact assign a percentage of fault to every entity that caused the damages, and that can include a driver, a government and a contractor in the same case.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Who maintains the road: the City of Spokane, Spokane County or WSDOT?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Washington splits the job by statute, and the answer can change within a few blocks.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">State highways and interstates</h3><p class="text-white/75 text-base leading-relaxed mb-5">RCW 47.01.260(1) gives the Department of Transportation the powers and duties necessary to plan, design, construct, repair, operate and maintain state highways, including bridges and drainage facilities. Inside a city, RCW 47.24.020(2) gives the department full jurisdiction, responsibility and control over a state limited access highway inside the city.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">County roads</h3><p class="text-white/75 text-base leading-relaxed mb-5">Under RCW 36.75.020, county roads are established, constructed, repaired and maintained by the county legislative authority as agents of the state, under the supervision of the county engineer. Outside city limits, that usually means Spokane County.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">City streets that carry a state route</h3><p class="text-white/75 text-base leading-relaxed mb-5">This is the hard case. Under RCW 47.24.010, the department designates which city streets form part of the route of a state highway, and those streets become part of the state highway system. RCW 47.24.020 then divides the work. The city is responsible for the street beyond the curbs, provides street lighting, and cleans the street and removes snow, while the state plows the roadway when necessary. In a city above the population thresholds in the statute, the city installs, maintains and operates the traffic signals, signs and traffic control devices at its own expense. Under RCW 47.24.020(13), "striping, lane marking, and channelization are considered traffic control devices." Whether a particular stretch of Division or another arterial carries a state route is a fact to confirm early.</p><p class="text-white/75 text-base leading-relaxed mb-5">Other entities can share responsibility. A utility or contractor that opened the pavement, a construction company running a work zone, or a transit agency can each be part of the fault allocation.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What if a construction zone caused the crash?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Work zones add parties. The government that owns the road, the contractor doing the work, and any subcontractor that set out the cones and signs can each be part of the fault allocation under RCW 4.22.070(1). The claim filing statutes in chapters 4.96 and 4.92 RCW govern claims against governments and their officers, employees and volunteers. A private contractor is not named in them.</p><p class="text-white/75 text-base leading-relaxed mb-5">The documents that matter most are the traffic control plan for the project, daily logs of what signs and devices were in place, inspection records, and any complaints about the zone. Photographs from the day of the crash, showing where the cones, barrels and signs actually were, are often the strongest evidence, because work zones change from day to day.</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=dangerous-road-crash-claim-spokane&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How do I find out whether the city knew about the pothole?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Ask for the records. RCW 42.56.070(1) requires each agency to make all public records available for inspection and copying unless a specific exemption applies. Under RCW 42.56.520(1), the agency must respond within five business days, in one of the ways the statute lists. It may provide the record, provide a link, acknowledge the request with a reasonable estimate of the time it needs, ask you to clarify, or deny the request.</p><p class="text-white/75 text-base leading-relaxed mb-5">Useful requests in a road claim include complaint and service request logs for the location, work orders and repair history, signal maintenance and outage records, crash history at the intersection, inspection reports, and construction plans or traffic control plans for a work zone. Ask early and be specific about the place and the time period. The records also tell you which entity treats the road as its own.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What do I have to file before suing a city or the state?</h2><p class="text-white/75 text-base leading-relaxed mb-5">A tort claim, and then a wait. RCW 4.96.010(1) states that filing a claim for damages within the time allowed by law "shall be a condition precedent to the commencement of any action claiming damages."</p><p class="text-white/75 text-base leading-relaxed mb-5">For a city or county, RCW 4.96.020(2) requires the claim to be presented to the agent the governing body appointed to receive claims, whose name and address are recorded with the county auditor. For the state, RCW 4.92.100(1) requires presentation to the Office of Risk Management. The state requires the standard tort claim form. A city or county must accept it and may also offer its own form. The standard form asks for a description of the conduct and circumstances, the injury, the time and place, the people involved, the amount claimed, and your residence.</p><p class="text-white/75 text-base leading-relaxed mb-5">No suit may be filed until sixty calendar days after the claim is presented, under RCW 4.96.020(4) for local government and RCW 4.92.110 for the state. The limitation period is tolled during the sixty days. Both presentment sections are liberally construed, as to content and procedure, so that substantial compliance is enough, under RCW 4.96.020(5) and RCW 4.92.100(3). Those provisions are no reason to risk sending the claim to the wrong government. The companion article on tort claims against government entities covers presentment in detail.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How long do I have after a crash caused by a road defect?</h2><p class="text-white/75 text-base leading-relaxed mb-5">The limitation period is three years under RCW 4.16.080(2), and the presentment rule is in RCW 4.96.020(2). The claim must be presented within that period, and the limitation period is tolled during the sixty days that follow. The work of identifying the right entity still comes first, and it takes time. Road conditions also change. A pothole gets patched and a signal gets repaired, sometimes within days of a crash.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What should I do after a crash I think the road caused?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Photograph the condition before it changes, with something in the frame for scale and a wide shot showing the location. Note the nearest address or milepost. Get the report or incident number, and ask the officer to record the road condition. Keep any damaged parts, such as a bent rim or a torn tire. Write down the names of witnesses who saw the condition, and of anyone who said it had been there for a while.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">The claim goes to the city for a crash on a stretch of road the state controls, or to the county for a street inside city limits.</p><p class="text-white/75 text-base leading-relaxed mb-5">The complaint is filed before the sixty days have run.</p><p class="text-white/75 text-base leading-relaxed mb-5">The pothole is patched the next week and nobody photographed it first.</p><p class="text-white/75 text-base leading-relaxed mb-5">Nobody requests the complaint log or work order history, which is the record most likely to show the entity knew about the condition.</p><p class="text-white/75 text-base leading-relaxed mb-5">The claim names only the government, and the driver or contractor who shares the fault is left out of the allocation.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">The work starts with identifying who controls the road at that exact spot, under the statutes above and the agencies' own records. Then comes requesting the records that show what each entity knew and when, documenting the condition before it is repaired, and presenting a complete, properly signed tort claim to the right agent. A lawyer calendars the sixty days and the three years together, and evaluates any claim against a driver or contractor at the same time.</p><p class="text-white/75 text-base leading-relaxed mb-5">I take personal injury cases on a contingent fee. My written agreement states the percentage and how case expenses are handled, as RPC 1.5(c) requires.</p><p class="text-white/75 text-base leading-relaxed mb-5">My office is in downtown Spokane, and I represent clients in Spokane, Yakima, Benton, Franklin, Kittitas and Klickitat counties. I am admitted in Washington, WSBA #55307, and Oregon, OSB #242384.</p><p class="text-white/75 text-base leading-relaxed mb-5">If a road condition contributed to your crash, I offer a free consultation by appointment at my Spokane office, 601 W. 1st Ave., Suite 1400. Bring your photographs, the report or incident number, the exact location, and any notes on who said the condition had been there before.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/tort-claim-against-government-washington" data-discover="true">Suing the City, the County, or a School District in Washington: The Claim You Have to File First</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/car-accident-washington" data-discover="true">After a Car or Truck Crash in Washington: What the First Thirty Days Decide</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/motorcycle-accident-washington" data-discover="true">Motorcycle Accidents in Washington: The Lane, the Helmet Argument, and the Coverage Nobody Told You to Buy</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/personal-injury-claims-washington" data-discover="true">Personal Injury Claims in Spokane: The Deadline, Your Own Insurance, and How Fault Gets Split</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=dangerous-road-crash-claim-spokane&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-10 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs tracking-wide">JDL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/probate-estate-litigation" data-discover="true">Probate &amp; Estate Litigation</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/real-estate-law" data-discover="true">Real Estate</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>

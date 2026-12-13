@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6QB7N65Z8X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // The signing and intake links carry a bearer token in the path. Sending
+      // that URL to Analytics would hand Google a working credential to a
+      // client's document, so those pages are never tracked.
+      if (/^\/(sign|signet|intake)\//.test(location.pathname)) {
+        window['ga-disable-G-6QB7N65Z8X'] = true;
+      }
+      gtag('config', 'G-6QB7N65Z8X');
+    </script>
+
+    <!-- Primary SEO -->
+    <title>Hit by a Semi Truck in Washington? | Justin D. Leigh</title>
+    <meta name="description" content="Hit by a semi truck in Washington? Who is liable besides the driver, federal minimum insurance for trucking companies, and the driver logs to preserve.">
+    <meta name="keywords" content="attorney Spokane WA, Spokane lawyer, downtown Spokane attorney, Inland Northwest attorney, Spokane County lawyer, real estate attorney Spokane, estate planning lawyer Spokane, personal injury attorney Spokane, family law attorney Spokane, business lawyer Washington, civil litigation Washington, landlord tenant attorney, alcohol beverage law, employment lawyer Washington, brewery lawyer, craft beer attorney, TTB compliance attorney, alcohol licensing lawyer Washington, winery lawyer, distillery attorney, Dwinell Country Ales, beverage industry legal counsel">
+    <meta name="author" content="Justin D. Leigh, Attorney-at-Law">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <!--
+      NO CANONICAL TAG HERE ON PURPOSE.
+
+      This is a client-rendered SPA: every route is served this same index.html.
+      A hardcoded canonical therefore appeared on EVERY page, telling search
+      engines that /ai, /alcohol-beverage-law and /contact were all duplicates
+      of the homepage - while sitemap.xml simultaneously asked for all four to
+      be indexed. Canonical wins that argument, so the practice-area pages were
+      asking not to be ranked.
+
+      With no canonical, each URL is treated as its own page, which is correct.
+
+      Restore a canonical ONLY once the site pre-renders per-route HTML (static
+      generation or a Next.js move), at which point each page can carry one that
+      points at itself.
+    -->
+
+    <!-- Geographic SEO -->
+    <meta name="geo.region" content="US-WA">
+    <meta name="geo.placename" content="Spokane, Washington">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.justindleigh.com/og-card-v3-1200x630.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Law Office of Justin D. Leigh">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.justindleigh.com/og-card-v3-1200x630.jpg">
+
+    <!-- Structured Data: Local Business + Attorney -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://www.justindleigh.com/#business",
+      "name": "Law Office of Justin D. Leigh",
+      "alternateName": "Justin D. Leigh, Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "logo": "https://www.justindleigh.com/favicon.svg",
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "description": "Justin D. Leigh is an independent attorney in downtown Spokane, WA offering real estate, business, estate planning, personal injury, family law, and litigation services. He builds and runs the AI systems his own practice uses. Free consultations, by appointment.",
+      "telephone": "+1-509-426-4415",
+      "email": "justindleigh@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "By Appointment Only"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Spokane, WA",
+          "containedInPlace": { "@type": "State", "name": "Washington" }
+        },
+        { "@type": "Place", "name": "Inland Northwest" }
+      ],
+      "knowsAbout": [
+        "Real Estate Law",
+        "Land Use and Zoning",
+        "Landlord-Tenant Law",
+        "Estate Planning",
+        "Probate",
+        "Personal Injury",
+        "Criminal Defense",
+        "Civil Litigation",
+        "Business Law",
+        "Alcohol Beverage Law",
+        "Employment Law",
+        "Civil Rights"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Legal Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate & Land Use" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landlord-Tenant Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estate Planning & Probate" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal Injury" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Strategy & Formation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alcohol Beverage Law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Litigation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law (Employee-Side)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a",
+        "https://www.avvo.com/attorneys/99201-wa-justin-leigh-4695980.html"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: Attorney Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Attorney",
+      "name": "Justin D. Leigh",
+      "jobTitle": "Attorney-at-Law",
+      "url": "https://www.justindleigh.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/justin-leigh-65706536a",
+        "https://www.avvo.com/attorneys/99201-wa-justin-leigh-4695980.html"
+      ],
+      "image": "https://www.justindleigh.com/headshot.webp",
+      "telephone": "+1-509-426-4415",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "601 W. 1st Ave., Ste. 1400",
+        "addressLocality": "Spokane",
+        "addressRegion": "WA",
+        "postalCode": "99201",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@type": "LegalService",
+        "name": "Law Office of Justin D. Leigh"
+      },
+      "knowsAbout": ["Washington State Law", "Oregon Law", "Real Estate", "Estate Planning", "Personal Injury", "Criminal Defense", "Business Law", "Civil Litigation", "Alcohol Beverage Law", "Employment Law", "Legal Technology"]
+    }
+    </script>
+
+    <!-- Structured Data: Website SearchAction -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://www.justindleigh.com",
+      "name": "Law Office of Justin D. Leigh",
+      "description": "Attorney in downtown Spokane, WA serving Spokane and the Inland Northwest"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <script type="module" crossorigin="" src="/assets/index-DYa2_xQ3.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-CaMrQv2S.css">
+  <link rel="canonical" href="https://www.justindleigh.com/blog/semi-truck-accident-washington">
+  <meta property="og:url" content="https://www.justindleigh.com/blog/semi-truck-accident-washington">
+  <meta property="og:title" content="Hit by a Semi Truck in Washington? | Justin D. Leigh">
+  <meta property="og:description" content="Hit by a semi truck in Washington? Who is liable besides the driver, federal minimum insurance for trucking companies, and the driver logs to preserve.">
+  <meta name="twitter:title" content="Hit by a Semi Truck in Washington? | Justin D. Leigh">
+  <meta name="twitter:description" content="Hit by a semi truck in Washington? Who is liable besides the driver, federal minimum insurance for trucking companies, and the driver logs to preserve.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Hit by a Semi Truck in Washington? Who Pays and Which Records to Save","description":"Hit by a semi truck in Washington? Who is liable besides the driver, federal minimum insurance for trucking companies, and the driver logs to preserve.","url":"https://www.justindleigh.com/blog/semi-truck-accident-washington","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.justindleigh.com/blog/semi-truck-accident-washington"},"datePublished":"2026-10-04","dateModified":"2026-12-13","wordCount":1626,"inLanguage":"en-US","articleSection":"Personal Injury","author":{"@type":"Person","name":"Justin D. Leigh","jobTitle":"Attorney","url":"https://www.justindleigh.com"},"publisher":{"@type":"LegalService","name":"Law Office of Justin D. Leigh","legalName":"Justin D. Leigh, PLLC","url":"https://www.justindleigh.com"}}</script>
+</head>
+  <body>
+    <div id="root"><a href="#main-content" class="skip-link">Skip to main content</a><nav aria-label="Main navigation" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 animate-nav-down bg-transparent"><div class="max-w-[1440px] w-full mx-auto px-6 lg:px-10 h-[72px] flex items-center justify-between"><a class="flex items-center gap-2 sm:gap-3 group flex-shrink-0" href="/" data-discover="true"><div class="w-11 h-8 border border-gold/60 flex items-center justify-center text-gold font-serif font-bold text-sm tracking-wide group-hover:bg-gold/10 transition-colors">JDL</div><span class="font-medium tracking-tight text-white text-sm hidden sm:block">Justin D. Leigh</span></a><div class="hidden xl:flex items-center gap-1"><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#practice" data-discover="true">Practice Areas</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#about" data-discover="true">About</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/#why" data-discover="true">Why Justin</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/personal-injury" data-discover="true">Personal Injury</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/blog" data-discover="true">Articles</a><a class="relative px-4 py-2 text-[13px] font-medium tracking-wide transition-colors whitespace-nowrap text-white/40 hover:text-white/70" href="/contact" data-discover="true">Contact</a></div><div class="hidden xl:flex items-center gap-5"><a class="relative px-4 py-2 text-[12px] font-semibold tracking-wide border border-gold/60 text-gold hover:bg-gold hover:text-navy transition-all duration-300 whitespace-nowrap" href="/evergreen-legal-ai" data-discover="true">Integrate A.I. Into Your Practice</a><a href="tel:5094264415" class="text-[13px] text-gold hover:text-gold-light transition-colors whitespace-nowrap">(509) 426-4415</a><a class="relative px-5 py-2.5 text-[12px] font-semibold text-navy bg-gold hover:bg-gold-light transition-all duration-300 tracking-wide whitespace-nowrap" href="/contact" data-discover="true">Contact Us</a><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 ml-3" aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button></div><div class="xl:hidden flex items-center gap-3"><button class="relative w-12 h-6 rounded-full bg-white/10 border border-white/10 flex items-center transition-colors duration-300 hover:bg-white/15 " aria-label="Toggle theme"><div class="absolute w-5 h-5 rounded-full transition-all duration-300 flex items-center justify-center text-[10px] left-0.5 bg-navy text-gold">🌙</div></button><button class="w-10 h-10 flex items-center justify-center relative" aria-label="Menu"><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[13px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[19px]"></span><span class="absolute w-5 h-[1.5px] bg-white transition-all duration-300 top-[25px]"></span></button></div></div><style>
+        @keyframes navSlideDown {
+          from { opacity: 0; transform: translateY(-80px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-nav-down {
+          animation: navSlideDown 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      </style></nav><main id="main-content"><section class="min-h-screen bg-black pt-28 pb-16 px-6"><article class="article-prose max-w-3xl mx-auto"><a class="text-[11px] uppercase tracking-[3px] text-gold hover:text-gold-light transition-colors" href="/blog" data-discover="true">← All articles</a><h1 class="font-serif text-[clamp(1.9rem,4vw,3rem)] font-light text-white mt-6 mb-5 leading-tight">Hit by a Semi Truck in Washington? Who Pays and Which Records to Save</h1><div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-white/40 text-xs mb-10 pb-10 border-b border-white/5"><span>Justin D. Leigh, Attorney-at-Law</span><span class="text-white/20">·</span><span>7 min read</span><span class="text-white/20">·</span><time datetime="2026-12-12">December 12, 2026</time></div><p class="text-white/85 text-lg leading-relaxed mb-6">A loaded tractor-trailer drifted into your lane on I-90 east of Spokane Valley and caught the rear corner of your car. The driver was polite and handed you a card with one company's name on it, while the door of the tractor carried another. Three days later an adjuster called from an insurer you had never heard of. A truck crash can look like a car crash with a bigger vehicle, but the claim runs through a regulated industry that keeps records about the driver, the truck and the trip. Federal rules let a carrier discard some of those records within months.</p><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Who is liable when a semi truck hits you in Washington?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Often more than one company. For chapter 46.32 RCW, RCW 46.32.005 defines a commercial motor vehicle to include a vehicle used in interstate or intrastate commerce with a gross vehicle weight rating or gross combination weight rating of 10,001 pounds or more. The tractor, the trailer, the load and the driver can each belong to a different business.</p><p class="text-white/75 text-base leading-relaxed mb-5">Washington's fault statute is written for crashes with several responsible parties. RCW 4.22.070(1) has the trier of fact determine the percentage of the total fault attributable to every entity that caused the claimant's damages. Under RCW 4.22.070(1)(a), a party is responsible for the fault of another person "when a person was acting as an agent or servant of the party." Whether the driver was acting for a particular carrier, and whether a shipper, a loader or a repair shop added fault of its own, are questions the evidence has to answer.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">The driver says he is an owner-operator. Is the trucking company responsible?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Federal leasing rules speak to this situation. When an authorized carrier leases equipment, 49 C.F.R. 376.12(c)(1) requires the lease to provide that the carrier "shall have exclusive possession, control, and use of the equipment for the duration of the lease" and "shall assume complete responsibility for the operation of the equipment for the duration of the lease."</p><p class="text-white/75 text-base leading-relaxed mb-5">The same section limits what that clause settles. Under 49 C.F.R. 376.12(c)(4), the required provision is not intended to affect whether the lessor or the driver is an independent contractor or an employee of the carrier. The lease is evidence of who controlled the truck, and getting a copy is part of the early work.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How much insurance does a trucking company have to carry?</h2><p class="text-white/75 text-base leading-relaxed mb-5">For many carriers, far more than a passenger car. For an ordinary driver, RCW 46.30.020 requires liability insurance, or another listed form of financial responsibility, of at least the amounts in RCW 46.29.090: twenty-five thousand dollars for injury to one person and fifty thousand for two or more in one accident. For trucking, 49 C.F.R. 387.7(a) bars a motor carrier from operating a motor vehicle until it has the minimum levels of financial responsibility set in 49 C.F.R. 387.9.</p><p class="text-white/75 text-base leading-relaxed mb-5">The schedule in 49 C.F.R. 387.9 turns on the cargo and the kind of commerce. A for-hire carrier hauling nonhazardous property in interstate or foreign commerce, in a vehicle rated at 10,001 pounds or more, must carry $750,000. The figure is $1,000,000 for the oil and hazardous materials in the third category of the table, and $5,000,000 for the bulk hazardous materials the table lists separately. These are floors. A carrier may carry more, and an excess policy may sit above the primary one.</p><p class="text-white/75 text-base leading-relaxed mb-5">The proof is not secret. 49 C.F.R. 387.7(d) requires the carrier to keep proof of its financial responsibility at its principal place of business. Under 49 C.F.R. 387.7(e)(1), that proof "shall be considered public information and be produced for review upon reasonable request by a member of the public."</p><div class="my-14 glass border border-gold/20 p-6 sm:p-7"><p class="text-white/80 text-base leading-relaxed mb-5">If this is describing your situation, tell me what is going on. I read what comes in myself, and I will tell you whether it is something I can help with.</p><a class="inline-block px-6 py-2.5 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=semi-truck-accident-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What records does a trucking company keep, and for how long?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Federal rules require carriers to keep records, but only for set periods. Those periods are the reason to act in the first weeks.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">Driver logs and hours of service</h3><p class="text-white/75 text-base leading-relaxed mb-5">Subject to listed exceptions, 49 C.F.R. 395.3 limits a property-carrying driver to 11 hours of driving after 10 consecutive hours off duty. It also bars driving once 14 consecutive hours have passed since the driver came on duty after that rest. 49 C.F.R. 395.8(a)(1)(i) requires most carriers to have their drivers record duty status on an electronic logging device. Under 49 C.F.R. 395.8(k)(1), the carrier must keep records of duty status and supporting documents for at least six months from the date of receipt.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">Maintenance and inspection records</h3><p class="text-white/75 text-base leading-relaxed mb-5">49 C.F.R. 396.3 requires a carrier to systematically inspect, repair and maintain the vehicles it controls, and to keep maintenance records for each vehicle it controls for 30 consecutive days. Under 49 C.F.R. 396.3(c), those records must be kept where the vehicle is housed or maintained for one year, and for six months after the vehicle leaves the carrier's control.</p><h3 class="text-[11px] font-semibold tracking-[3px] uppercase text-gold mt-8 mb-3">The driver qualification file and the accident register</h3><p class="text-white/75 text-base leading-relaxed mb-5">Under 49 C.F.R. 391.51, a carrier keeps a qualification file for each driver, including the employment application, driving records from each licensing state and the medical examiner's certificate. Subsection (c) requires the file to be kept for as long as the driver is employed and for three years after, though subsection (d) lets a carrier remove some items, including the medical examiner's certificate, three years after they were made. Under 49 C.F.R. 390.15(b), a carrier keeps an accident register for three years after each accident, as 49 C.F.R. 390.5 defines that term, with copies of accident reports required by governments or insurers.</p><p class="text-white/75 text-base leading-relaxed mb-5">Washington applies much of this to trucks that never leave the state. WAC 446-65-010(1) adopts parts of Title 49 of the Code of Federal Regulations, including parts 376, 379, 387, 390, 391, 395 and 396, "for motor carriers used in intrastate or interstate commerce," with exceptions it lists for certain intrastate drivers and operations.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What should I do after a truck accident to protect the evidence?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Send a preservation letter early. Six months for duty status records is a short window, and a claim can take longer than that to come together. The letter goes to every company involved and asks it to keep the electronic logging data, the records of duty status and supporting documents, dispatch messages, maintenance and inspection records, the driver qualification file, and any camera or onboard data from the truck. A letter is not a court order, but it puts each company on notice that a claim is coming and which records matter.</p><p class="text-white/75 text-base leading-relaxed mb-5">Your own steps matter as much. Photograph the tractor and trailer, including every company name and number painted on the doors and the trailer. Get the report or incident number. RCW 46.52.030(1) requires a driver in a crash involving injury to make a written report within four days unless a law enforcement officer is making the report. See a doctor promptly. The companion article on what to do after a car or truck crash in the first thirty days covers each of those steps in more detail.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">How long do I have to file a truck accident claim?</h2><p class="text-white/75 text-base leading-relaxed mb-5">Three years in the ordinary case. RCW 4.16.080(2) sets a three-year limit for "any other injury to the person or rights of another," which covers a crash with a commercial vehicle. The federal retention periods are much shorter than that, which is why the records question comes first.</p><p class="text-white/75 text-base leading-relaxed mb-5">If the truck belonged to a city, a county or a state agency, such as a plow, a dump truck or a transit vehicle, a tort claim must be presented and sixty days must pass before suit. The companion article on tort claims against government entities covers that step.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Where this goes wrong</h2><p class="text-white/75 text-base leading-relaxed mb-5">Nobody asks for the driver logs until the six-month retention period under 49 C.F.R. 395.8(k)(1) has passed.</p><p class="text-white/75 text-base leading-relaxed mb-5">The claim is made only against the company named on the driver's card, while the carrier operating under the lease is never identified.</p><p class="text-white/75 text-base leading-relaxed mb-5">The injured person assumes the trucking company's insurance is the state minimum and settles against that number, without asking to see the carrier's proof of financial responsibility.</p><p class="text-white/75 text-base leading-relaxed mb-5">Treatment stops when the first adjuster questions a bill, and the gap is later argued as a failure to mitigate under RCW 4.22.015.</p><p class="text-white/75 text-base leading-relaxed mb-5">A government truck is treated like any other, and the tort claim is never presented.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">What a lawyer does here</h2><p class="text-white/75 text-base leading-relaxed mb-5">The early work is identifying every company with a role in the truck and the trip, sending preservation letters before records age out, requesting the carrier's proof of insurance, and getting the lease and the driver's file. Then comes your own coverage, including PIP and underinsured motorist coverage, and a deadline calendar that accounts for any government defendant. Fault in a multi-vehicle or multi-company crash is allocated under RCW 4.22.070, and the evidence that moves the allocation is easiest to gather early.</p><p class="text-white/75 text-base leading-relaxed mb-5">I take personal injury cases on a contingent fee. My written agreement states the percentage and how case expenses are handled, as RPC 1.5(c) requires.</p><p class="text-white/75 text-base leading-relaxed mb-5">My office is in downtown Spokane, and I represent clients in Spokane, Yakima, Benton, Franklin, Kittitas and Klickitat counties. I am admitted in Washington, WSBA #55307, and Oregon, OSB #242384.</p><p class="text-white/75 text-base leading-relaxed mb-5">If you were hurt in a crash with a commercial truck, I offer a free consultation by appointment at my Spokane office, 601 W. 1st Ave., Suite 1400. Bring the report or incident number, photographs of the truck, any card or paper the driver gave you, and the declarations page for your own auto policy.</p></div><div class="mt-12"><h2 class="font-serif text-2xl text-white mb-5 leading-snug">Disclaimer</h2><p class="text-white/75 text-base leading-relaxed mb-5">This article is general information about Washington law, not legal advice, and reading it does not create an attorney-client relationship. Law changes, and how it applies depends on facts specific to your situation. If you have a question about your own circumstances, speak with a lawyer.</p></div><div class="mt-16 pt-10 border-t border-white/5"><p class="text-white/40 text-xs leading-relaxed mb-8">This article is general information about Washington law, current as of publication. It is not legal advice, it does not create an attorney-client relationship, and the law changes. For advice on your own situation, speak to a lawyer.</p><div class="glass p-6 border border-white/5"><span class="text-[11px] uppercase tracking-[3px] text-gold block mb-3">Related</span><div class="flex flex-col gap-3"><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/car-accident-washington" data-discover="true">After a Car or Truck Crash in Washington: What the First Thirty Days Decide</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/personal-injury-claims-washington" data-discover="true">Personal Injury Claims in Spokane: The Deadline, Your Own Insurance, and How Fault Gets Split</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/underinsured-motorist-pip-claims-washington" data-discover="true">PIP and Underinsured Motorist Claims in Washington: When the Claim Is Against Your Own Insurer</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/tort-claim-against-government-washington" data-discover="true">Suing the City, the County, or a School District in Washington: The Claim You Have to File First</a><a class="font-serif text-xl text-white hover:text-gold-light transition-colors leading-snug block" href="/blog/insurance-low-settlement-offer-washington" data-discover="true">Insurance Company Offered a Low Settlement? What to Do in Washington</a></div></div><div class="text-center mt-12"><a class="inline-block px-8 py-3 border border-gold/40 text-gold hover:bg-gold/10 transition-colors text-sm tracking-wide" href="/contact?from=semi-truck-accident-washington&amp;area=Personal%20Injury" data-discover="true">Tell me about your situation</a></div></div></article></section></main><footer aria-label="Site footer" class="bg-black border-t border-white/5 py-10 px-6"><div class="max-w-7xl mx-auto"><div class="flex flex-col sm:flex-row items-start justify-between gap-8"><div><div class="flex items-center gap-3 mb-3"><div class="w-10 h-7 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-xs tracking-wide">JDL</div><span class="text-sm text-white/40">Law Office of Justin D. Leigh</span></div><div class="text-[12px] text-white/30 space-y-1 ml-10"><p>Justin D. Leigh, Attorney at Law</p><p>601 W. 1st Ave., Ste. 1400, Spokane, WA 99201</p><p>By appointment only</p><p>WSBA #55307</p><p class="mt-2"><a href="tel:5094264415" class="text-gold/60 hover:text-gold transition-colors">(509) 426-4415</a></p></div></div><div class="flex flex-col sm:flex-row gap-8"><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Navigate</span><a href="/#about" class="text-xs text-white/30 hover:text-gold/70 transition-colors">About</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/contact" data-discover="true">Contact</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/personal-injury" data-discover="true">Personal Injury</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/probate-estate-litigation" data-discover="true">Probate &amp; Estate Litigation</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/real-estate-law" data-discover="true">Real Estate</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/alcohol-beverage-law" data-discover="true">Beverage Law</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/blog" data-discover="true">Articles</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/evergreen-legal-ai" data-discover="true">Evergreen Legal AI</a></div><div class="flex flex-col gap-2"><span class="text-[10px] font-semibold tracking-[2px] uppercase text-white/20 mb-1">Legal</span><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/privacy" data-discover="true">Privacy Policy</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/terms" data-discover="true">Terms &amp; Disclaimer</a><a class="text-xs text-white/30 hover:text-gold/70 transition-colors" href="/accessibility" data-discover="true">Accessibility</a></div></div></div><div class="mt-8 pt-6 border-t border-white/5 text-center text-[11px] text-white/20 tracking-wide leading-relaxed"><p>© 2026 Justin D. Leigh, PLLC, d/b/a Law Office of Justin D. Leigh. All rights reserved.</p><p class="mt-1">Licensed to practice law in Washington and Oregon.</p><p class="mt-1">Attorney advertising. Prior results do not guarantee a similar outcome. The hiring of a lawyer is an important decision that should not be based solely upon advertisements.</p></div></div></footer></div>
+  
+
+</body></html>

@@ -290,6 +290,16 @@
     ],
     "new_cards": [
       {
+        "title": "Truck Accidents",
+        "href": "/blog/semi-truck-accident-washington",
+        "desc": "Crashes with semi trucks and commercial vehicles, and the carrier records that have to be preserved early."
+      },
+      {
+        "title": "Rideshare Accidents",
+        "href": "/blog/uber-lyft-accident-washington",
+        "desc": "Crashes involving a driver for a company like Uber or Lyft, where whose insurance applies depends on the app."
+      },
+      {
         "title": "Claims Against Government",
         "href": "/blog/tort-claim-against-government-washington",
         "desc": "Injuries caused by a city, county, school district, transit authority or state agency, where a tort claim has to be presented before any lawsuit."
@@ -301,7 +311,7 @@
       },
       {
         "title": "Sexual Assault and Abuse",
-        "href": null,
+        "href": "/blog/sexual-abuse-civil-lawsuit-washington",
         "desc": "Civil claims against the person responsible and, where they failed to protect you, the school, church, employer or agency that should have."
       },
       {
